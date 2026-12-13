@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env/
+.pytest_cache/
+/runs/
+/analysis*/
+*.h5
+*.hdf5
+*.xdmf
+*.vtu
+*.pvtu
+*.log
+*.bp/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,90 @@
+schema_version: 1
+geometry:
+  kind: annular
+  cell_diameter_mm: 18.0
+  cell_height_mm: 65.0
+  radial_clearance_mm: 5.0
+  bottom_clearance_mm: 5.0
+  top_clearance_mm: 5.0
+  enclosure_thickness_mm: 0.0
+mesh:
+  max_size_mm: 2.0
+  min_size_mm: 0.5
+  optimize: true
+  curvature_points: 24
+  threads: 1
+simulation:
+  duration_s: 3600
+  timestep_s: 5.0
+  output_interval_s: 60
+  min_timestep_s: 0.15625
+  max_timestep_s: 5.0
+  growth_factor: 1.25
+  shrink_factor: 0.5
+  adaptive: true
+thermal:
+  initial_temperature_K: 298.15
+  ambient_temperature_K: 298.15
+  convection_coefficient_W_m2K: 10.0
+  gravity_m_s2:
+  - 0
+  - 0
+  - -9.81
+  operating_temperature_limit_K: 313.15
+  load:
+    mode: constant_power
+    power_W: 2.0
+materials:
+  battery:
+    name: LFP_18650_Drake2014_transverse_isotropy
+    density_kg_m3: 2362.0
+    cp_J_kgK: 1720.0
+    conductivity_W_mK:
+    - - 0.2
+      - 0
+      - 0
+    - - 0
+      - 0.2
+      - 0
+    - - 0
+      - 0
+      - 30.4
+  pcm:
+    name: n_octadecane_Faden2019_constant_properties
+    reference_density_kg_m3: 775.6
+    reference_temperature_K: 301.15
+    solid_cp_J_kgK: 1900.0
+    liquid_cp_J_kgK: 2240.0
+    solid_k_W_mK: 0.32
+    liquid_k_W_mK: 0.15
+    viscosity_Pa_s: 0.00375
+    expansion_coefficient_K_inv: 0.000836
+    melting_temperature_K: 301.15
+    latent_heat_J_kg: 243680.0
+  enclosure:
+    name: aluminium_surrogate
+    density_kg_m3: 2700.0
+    cp_J_kgK: 900.0
+    conductivity_W_mK: 180.0
+physics:
+  flow_enabled: true
+  phase_change:
+    melting_interval_K: 2.0
+    mushy_zone_coefficient_kg_m3s: 100000.0
+    regularization_epsilon: 0.001
+    fraction_profile: smoothstep
+numerics:
+  coupling: staggered_oseen
+  quadrature_degree: 8
+  energy_step_atol_J: 1.0e-06
+  energy_step_rtol: 1.0e-05
+  heat:
+    snes_rtol: 1.0e-09
+    snes_atol: 1.0e-10
+    snes_max_it: 25
+    ksp_rtol: 1.0e-10
+    streamline_diffusion: 0.25
+  flow:
+    linear_solver: auto
+    ksp_rtol: 1.0e-10
+    ksp_max_it: 500

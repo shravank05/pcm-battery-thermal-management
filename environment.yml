@@ -1,0 +1,16 @@
+name: pcm-battery
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - fenics-dolfinx=0.11.*
+  - mpich
+  - mpi4py
+  - petsc4py
+  - python-gmsh
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - h5py
+  - pyyaml

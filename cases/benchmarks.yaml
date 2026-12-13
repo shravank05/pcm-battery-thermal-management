@@ -1,0 +1,36 @@
+# The Faden cavity is an unsuccessful experimental validation attempt.
+faden_cavity:
+  kind: faden
+  n: 10
+  dt: 5.0
+  width: 0.2
+  duration: 14400.0
+  output: 3600.0
+sensible_heat:
+  kind: sensible
+  n: 80
+  dt: 5.0
+  width: 0.2
+  duration: 1800.0
+  output: 300.0
+stefan_240:
+  kind: stefan
+  n: 240
+  dt: 1.25
+  width: 0.125
+  duration: 1800.0
+  output: 300.0
+stefan_160:
+  kind: stefan
+  n: 160
+  dt: 2.5
+  width: 0.25
+  duration: 1800.0
+  output: 300.0
+stefan_80:
+  kind: stefan
+  n: 80
+  dt: 5.0
+  width: 0.5
+  duration: 1800.0
+  output: 300.0

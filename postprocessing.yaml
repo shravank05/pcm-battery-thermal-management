@@ -1,0 +1,32 @@
+style:
+  paper: "#FEFEFA"
+  ink: "#242826"
+  secondary: "#626862"
+  rules: "#D9DCD6"
+  accent: "#344E5C"
+
+  colors:
+    - "#0072B2"
+    - "#D55E00"
+    - "#009E73"
+    - "#CC79A7"
+    - "#6F4C9B"
+    - "#B8860B"
+    - "#626862"
+
+  temperature: inferno
+  fraction: cividis
+  velocity: viridis
+  difference: RdBu_r
+
+  font: ["Inter", "IBM Plex Sans", "DejaVu Sans"]
+
+  dpi: 350
+
+benchmark_model:
+  length_m: 0.04
+  cp_J_kgK: 2240.0
+  k_W_mK: 0.15
+  stefan_initial_K: 301.15
+  sensible_initial_K: 298.15
+  hot_delta_K: 10.0

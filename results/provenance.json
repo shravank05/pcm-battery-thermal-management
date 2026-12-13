@@ -1,0 +1,2424 @@
+{
+  "note": "Original archived input hashes refer to the original files before paths and case identifiers were normalized. The published scalar tables were independently recalculated from archived histories and benchmark samples. The field graphics were rendered from original archived HDF5/XDMF data; the raw field files are not distributed. Figures contain only completed runs. The two shortened runs are intentionally prescribed prefix studies, not incomplete cases.",
+  "runs": {
+    "reference": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 8,
+      "archived_configuration_sha256": "c44f065cd9de431101045a7b1ab656532b1de3aef3da4950e7bd47d5f22eb5b8",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "c44f065cd9de431101045a7b1ab656532b1de3aef3da4950e7bd47d5f22eb5b8",
+        "history.csv": "261c867d5b34189d1ecfa07970f01032b5e049b9b2d321134b1fc96674efc489",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "7bd5e5b4fdf72898da2fd110e0b54504c890f500a7b8547b339e64b72344e929",
+        "summary.json": "841389c991c2f7a313a8c6dc2f5003cf6932a6e499cab9a14a60e8ac208a1838"
+      }
+    },
+    "conduction_only_1p5mm": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 8,
+      "archived_configuration_sha256": "8eede0df12e6f2aa8641d7e351f8fcdc2318458507569da92cd4ea437071fa1c",
+      "mesh_sha256": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0",
+      "mesh": "data/meshes/annular_1p5mm.msh",
+      "archived_inputs": {
+        "case.yaml": "8eede0df12e6f2aa8641d7e351f8fcdc2318458507569da92cd4ea437071fa1c",
+        "history.csv": "f5baf0a3b3727bace90f4f759259d78f28f5d0bdb6072fc8c6d144840debbd5b",
+        "mesh.msh": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0",
+        "mesh_summary.json": "2bcfcb448f1784212eca024abf0c8b7248a53a3798a2751a027d68045c51dca1",
+        "summary.json": "0ba799d19f0e88b8f35b1a5d317dc9f4b62c6a83333f62e5e840b67d81686577"
+      }
+    },
+    "cylinder_in_box": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 8,
+      "archived_configuration_sha256": "21b5e748b182932db826b06757c0487a68f6199457822b69fe800af3cb24ead8",
+      "mesh_sha256": "b3b96b1a12507a611c1557c4d22cf1f1e67932d2db81f53ac256ab644e3dae93",
+      "mesh": "data/meshes/cylinder_in_box_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "21b5e748b182932db826b06757c0487a68f6199457822b69fe800af3cb24ead8",
+        "history.csv": "60d18ff844a5d37f0b5a64ace489810cca46f02901abf10203e0779bd5e71306",
+        "mesh.msh": "b3b96b1a12507a611c1557c4d22cf1f1e67932d2db81f53ac256ab644e3dae93",
+        "mesh_summary.json": "4ff532b5f9787ebf42d0c6d658722babc80c2af9b83f55d7e7eb2ae469fbd2ab",
+        "summary.json": "6b82fdfeb1f09324772176e13ed78b4eb2c857d57c0630ec8f52db8a48d45cdf"
+      }
+    },
+    "eicosane": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 8,
+      "archived_configuration_sha256": "2badf315cb7fb47e28cd8a34a2a2c5f0f0d451c96096862848c541ee7d4d199e",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "2badf315cb7fb47e28cd8a34a2a2c5f0f0d451c96096862848c541ee7d4d199e",
+        "history.csv": "3e7839730905e42b3babe0ced74a221c8921abfa8767d12d47c2c9d3675f596f",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "7bd5e5b4fdf72898da2fd110e0b54504c890f500a7b8547b339e64b72344e929",
+        "summary.json": "49b369536df823b702582bb56ed590441a43e26065eb7c15873ba2829455782a"
+      }
+    },
+    "exterior_convection_20": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 8,
+      "archived_configuration_sha256": "4c83cd9d72b8e895b598707c1b4f73839aca67d344ec5f23e54087d80122d746",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "4c83cd9d72b8e895b598707c1b4f73839aca67d344ec5f23e54087d80122d746",
+        "history.csv": "ce5d78a83fe100cf9dd4d1e89f151d469947837c66de347a0089b2b5c9a4849e",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "7bd5e5b4fdf72898da2fd110e0b54504c890f500a7b8547b339e64b72344e929",
+        "summary.json": "41333d9bdbaeaa8f53be5c89cfd91493a7bbd26e95987c7d02e293efe45ba498"
+      }
+    },
+    "exterior_convection_5": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 8,
+      "archived_configuration_sha256": "ada2a78a03a8b8a7112da92e139658fb20f6dd93a2c71842fcd1575b21582763",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "ada2a78a03a8b8a7112da92e139658fb20f6dd93a2c71842fcd1575b21582763",
+        "history.csv": "12e36785fbb577a03e68f84cb4e3c32c849f39e416febe880379044efc20044d",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "7bd5e5b4fdf72898da2fd110e0b54504c890f500a7b8547b339e64b72344e929",
+        "summary.json": "294c2e783f68805a925d5f6aa06c29c8bed3476457635dd2052d171bcf9795dd"
+      }
+    },
+    "heat_load_1W": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "2a1cd01e56b64c2a7d90cc7a2c19979e40b166e2b927b83b34a613654bf027b0",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "2a1cd01e56b64c2a7d90cc7a2c19979e40b166e2b927b83b34a613654bf027b0",
+        "history.csv": "0d5bfe9d0b03094a99253f76d258fb3f27b64abf9c4d7dab356811eb4c596497",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "a8626e0c1e88ecb7cf8a59fd4174871af0c27fe14c2e2bfb7870b13c55d41dd2",
+        "summary.json": "f39897a9a765eded5dd47cede84ea122f1bfde10f1279036758553487ea40be5"
+      }
+    },
+    "heat_load_1W_1p5mm": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "0fde78772d7d85a32d9f06202c2bbc92a4ef632c6f63fbed5a7cf71757c022e4",
+      "mesh_sha256": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0",
+      "mesh": "data/meshes/annular_1p5mm.msh",
+      "archived_inputs": {
+        "case.yaml": "0fde78772d7d85a32d9f06202c2bbc92a4ef632c6f63fbed5a7cf71757c022e4",
+        "history.csv": "160f626b659de56f4302a501df1d0053c0400600a5795d382ba38e17f2ed74fe",
+        "mesh.msh": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0",
+        "mesh_summary.json": "03959a5faf9363b8dd458dff82b8901d60d23a5b2eafe81b355c7fe6c58d3035",
+        "summary.json": "353268cedb440e614c1e35cc3ee1cd20bff06558d541f1537a54ed6a484cde44"
+      }
+    },
+    "heat_load_1p5W": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "d30e530ca41df9bfa008ef6457cefc2cda0e2579f9d5333d7b0c91617f49b9d3",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "d30e530ca41df9bfa008ef6457cefc2cda0e2579f9d5333d7b0c91617f49b9d3",
+        "history.csv": "b6ebf1092d441f7d0faa1ea2c4b72f7084d9afa63a034727c2a2d3ace40fcec7",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "e26fd40d0caa34c1f7d50399dace9e044e0c720793d0c1db159b2e6c62654d14",
+        "summary.json": "f86361c3363dc07df0f63809b06764999b1dc7a6e1b846ab2444f483548de715"
+      }
+    },
+    "heat_load_1p75W": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "fb29e0365ff4a79af53c322da96a2b2ab130a0c86156042a0eeb245f72558205",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "fb29e0365ff4a79af53c322da96a2b2ab130a0c86156042a0eeb245f72558205",
+        "history.csv": "669ee0ef5f7a3e74cfc1140d6704e744c0c3088cf1314a8e0a884d2699d1a024",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "cf2ae43ab3d55a9e0c078e9fdb1e6b72eb5ef808d7ee2aa3bef91216726bc0b4",
+        "summary.json": "d8ac1cb63db681fee8b9c73203276c6409d43a321c3c600e4d0d6a44c6838e8a"
+      }
+    },
+    "heat_load_1p875W": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "df284446a58d99bbd08e18dcefdee92f00b046cb1ef07d42ab04e732b8862ec9",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "df284446a58d99bbd08e18dcefdee92f00b046cb1ef07d42ab04e732b8862ec9",
+        "history.csv": "cba950363da49068abd10d1ba35fb8b9d576a5960c6334e18e4ffe3af3a3cfa0",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "7d4583e7c5dcaf8669a564edb033e13e496174c8b22da552a426794fbdb6a966",
+        "summary.json": "5e4af9baf2959584842e0e9018e8e02f4348eaa25c7be503b44bb55d95e0206c"
+      }
+    },
+    "heat_load_3W": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "e2e00f2308121b68dba865fe7a8578b00188498286d70864e99f54579e216b6a",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "e2e00f2308121b68dba865fe7a8578b00188498286d70864e99f54579e216b6a",
+        "history.csv": "240fc1f2ea3f584d4da745ba374a405a4bf232525d54e7dc2b31069927cf50de",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "a278b0df7d16f97081b559427bd467a17ae663fb955c566929284122b8ca7c2e",
+        "summary.json": "545d862b8cc5c2239a4413ab8faf3d08118f2751ac0258056251440da9c9b6a0"
+      }
+    },
+    "heat_load_3W_1p5mm": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "ea2d8312c759fee32476276cf7b374a9d5021e36dd9f501e3ed76cb9f70f3e45",
+      "mesh_sha256": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0",
+      "mesh": "data/meshes/annular_1p5mm.msh",
+      "archived_inputs": {
+        "case.yaml": "ea2d8312c759fee32476276cf7b374a9d5021e36dd9f501e3ed76cb9f70f3e45",
+        "history.csv": "0c55b29a039a42ea8cc59bec0805d4665c91555654084f0a0adc07c57faa4aa5",
+        "mesh.msh": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0",
+        "mesh_summary.json": "1faeec99dfc5120d5380055142f65d2bed9ce723f9899fa66e25d8a220ea5761",
+        "summary.json": "cd8df5ef32f23fe4f8286c7fc3afbd5410427cf1635f95365acf34d5c675df85"
+      }
+    },
+    "heat_load_3W_1p5mm_dt_1p25s_900s": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 900.0,
+      "last_time_s": 900.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "cf71e46c0351515a9940a2544d4521cba109f5b5ce4361a100bb49f10341ccb1",
+      "mesh_sha256": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0",
+      "mesh": "data/meshes/annular_1p5mm.msh",
+      "archived_inputs": {
+        "case.yaml": "cf71e46c0351515a9940a2544d4521cba109f5b5ce4361a100bb49f10341ccb1",
+        "history.csv": "84937c950521b789a87b99e8eb8c8e9f2d109c5d12c43d2da2c9c0c66ec9f85b",
+        "mesh.msh": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0",
+        "mesh_summary.json": "1faeec99dfc5120d5380055142f65d2bed9ce723f9899fa66e25d8a220ea5761",
+        "summary.json": "368738d1f8826b37ad3965a00322540d5b0eab7a7bd2195815c31e9f9b405639"
+      }
+    },
+    "heat_load_3W_1p5mm_dt_2p5s": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 8,
+      "archived_configuration_sha256": "a8a4e647a7de3c547893906bf57d869e59239facb2f23f91240977ad7ca7ce20",
+      "mesh_sha256": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0",
+      "mesh": "data/meshes/annular_1p5mm.msh",
+      "archived_inputs": {
+        "case.yaml": "a8a4e647a7de3c547893906bf57d869e59239facb2f23f91240977ad7ca7ce20",
+        "history.csv": "7e5fd8a2e373006ce673e32a5cd359f91963d90f0579c00beac0fe9790da2976",
+        "mesh.msh": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0",
+        "mesh_summary.json": "b1b48c913df361dd2ee5589581f36c261e50ed6bb73cc5fa5eeb3386a547261c",
+        "summary.json": "b7c34ebc9938a0ea9efa07bcaa8a96a071279e53534ef696604c9b5587500caa"
+      }
+    },
+    "hexadecane": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 8,
+      "archived_configuration_sha256": "8a792f30b9c800044936c02c02b8fcfd841898b42edc19441fa3181e05e2fdf3",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "8a792f30b9c800044936c02c02b8fcfd841898b42edc19441fa3181e05e2fdf3",
+        "history.csv": "adc166442b7a1b32695095f76a3553bd2a7fb7178dec2dbfe84e65cd24f9a2d7",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "7bd5e5b4fdf72898da2fd110e0b54504c890f500a7b8547b339e64b72344e929",
+        "summary.json": "a5f061ae48e214997246912b4b264da96d8822792ff6d24a6b32e7a3d330979b"
+      }
+    },
+    "melting_interval_1K": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "6611ee9077c5a9de1f0ef248c33e0dca26f066b00ddf75512695e634bdb2b031",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "6611ee9077c5a9de1f0ef248c33e0dca26f066b00ddf75512695e634bdb2b031",
+        "history.csv": "3de4f9490baa602a22c16fa5ac58fd8be98dc67d69dab142d980d516f3d82a36",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "3ab6a5b37d7c2b74aee8674e3f08e24c5eaf0dd4bf7e2490affd45aab36ce9d0",
+        "summary.json": "a1e842f41fd67dc3f5c2054799e94f939451208fd11929df6642a38deb7d7fef"
+      }
+    },
+    "melting_interval_1K_dt_1p25s_1800s": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 1800.0,
+      "last_time_s": 1800.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "bdfe8ea2bd1bb2d6007cce037fda96103341c2c363beef6db943d54bc5edcc45",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "bdfe8ea2bd1bb2d6007cce037fda96103341c2c363beef6db943d54bc5edcc45",
+        "history.csv": "86c02eefb893d2bb5291912cf6160357741e64b1b37afede5042d6215e0f246d",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "3ab6a5b37d7c2b74aee8674e3f08e24c5eaf0dd4bf7e2490affd45aab36ce9d0",
+        "summary.json": "4f0b1f46b61d26e309fc985869e8c719140f97a84482bd4586a683aafe77c99c"
+      }
+    },
+    "melting_interval_1K_dt_2p5s": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 8,
+      "archived_configuration_sha256": "e598d07785b43d760a360653d27501e7ad39ef6418f01ca917ff2d69f3b3cae4",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "e598d07785b43d760a360653d27501e7ad39ef6418f01ca917ff2d69f3b3cae4",
+        "history.csv": "c620af213c9725a16c12f23ae7cc75807958ad0b03f742aca494777d3c0cbecf",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "7bd5e5b4fdf72898da2fd110e0b54504c890f500a7b8547b339e64b72344e929",
+        "summary.json": "4065a4cf82e62ea20e49a830052770b8a7d0da732757b5a694f356556f9b1c0b"
+      }
+    },
+    "melting_interval_4K": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "a466285662def7d63b0898725becda1674c330051da9c1c53e2ddd32fd056400",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "a466285662def7d63b0898725becda1674c330051da9c1c53e2ddd32fd056400",
+        "history.csv": "e2a2ecec50cd412ba9eea7b78a9f32f04deffabf6c3cd980ccdb9737e12d6999",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "3ab6a5b37d7c2b74aee8674e3f08e24c5eaf0dd4bf7e2490affd45aab36ce9d0",
+        "summary.json": "a81a420ada3c0cb1ef878f4ab7f40f6332c4de371c4bbd7b7ad60330e471738b"
+      }
+    },
+    "mushy_coefficient_1e4": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "6e2718048e395c0ca7c5a1b19e06193c7eaeb8bbbb179a02fb0ddde68b3c074b",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "6e2718048e395c0ca7c5a1b19e06193c7eaeb8bbbb179a02fb0ddde68b3c074b",
+        "history.csv": "4afc385273cd7a6e9bbbc30d37cc1c874aed215e41c75c409925750466582f59",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "3ab6a5b37d7c2b74aee8674e3f08e24c5eaf0dd4bf7e2490affd45aab36ce9d0",
+        "summary.json": "9cc520e4a126591008e7858b9bef58692f9ce8b159b7622b988506d7a7a270f1"
+      }
+    },
+    "mushy_coefficient_1e6": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "917aa210853170de832699184ef1ad11debe23668209ac90d18bf258cfcfd3d0",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "917aa210853170de832699184ef1ad11debe23668209ac90d18bf258cfcfd3d0",
+        "history.csv": "3cf708b41d3de9adfad3ffc75b62476948c8ec3e7f847463b073c474c1cb0892",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "3ab6a5b37d7c2b74aee8674e3f08e24c5eaf0dd4bf7e2490affd45aab36ce9d0",
+        "summary.json": "684087a9e70b0f4505b1888939d1fd5f823d00ccf7897837cc61270c4d76a935"
+      }
+    },
+    "octadecane_double_conductivity": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "52feb93879801e3cadf3537e66d2f82621218ea48f37b6bc08f622a319e25985",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "52feb93879801e3cadf3537e66d2f82621218ea48f37b6bc08f622a319e25985",
+        "history.csv": "5c883c7441b9c778dfc5cc0dab8c7324ca23743960db7cf5d81c84e9db36b074",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "3ab6a5b37d7c2b74aee8674e3f08e24c5eaf0dd4bf7e2490affd45aab36ce9d0",
+        "summary.json": "34f825b5139b93d0abce48de346140a52c004c4df93750d4135da07d7e4d6898"
+      }
+    },
+    "prismatic_cell": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 8,
+      "archived_configuration_sha256": "38001e6ac57d6c2450aece626fd6f5a4284b2ab093f9784f96fc4a79eb4838de",
+      "mesh_sha256": "3b9910d9a0c8b7fe8af8957024578db099f287b67651efed9fad53aafeda4e10",
+      "mesh": "data/meshes/prismatic_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "38001e6ac57d6c2450aece626fd6f5a4284b2ab093f9784f96fc4a79eb4838de",
+        "history.csv": "bde58d10f8af78c4139925d23c7dcc1bc6cf781973ca45efa969a7443470a49c",
+        "mesh.msh": "3b9910d9a0c8b7fe8af8957024578db099f287b67651efed9fad53aafeda4e10",
+        "mesh_summary.json": "5c10f71e289425cde56311d50df3331c2bd037b66bd6973186239a997550588a",
+        "summary.json": "1c67b786f5f640247acfad10ae7eab4142f8503cb99356ddc4141be76eeb2c47"
+      }
+    },
+    "pulse_and_rest": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 8,
+      "archived_configuration_sha256": "39c9707afc5b21c24f9deb568e8f138dd5a07a2f0046a3716a3f04bc44f047e2",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "39c9707afc5b21c24f9deb568e8f138dd5a07a2f0046a3716a3f04bc44f047e2",
+        "history.csv": "2d3ead59d27cddd2d7eb72637c05cfc811bc87e4560b6ee6d480ef130fecc2c7",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "c57423d6664c4b2d73f25da51ea7d3a164e422fadde972e043ed3446ea922b6e",
+        "summary.json": "dea9f9b15b1e79dc60b1cd6f56609cceb1f3323963313d85e2cebe1e75151286"
+      }
+    },
+    "radial_clearance_2p5mm": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "c35a51ae0e20d4660d90b132d5c8c6e4bb7d34148dd9d80d7bb16f5499d2592c",
+      "mesh_sha256": "1bcb6907f5a55e1a92d6b0a4162e41e9d0bb22f38f7da4ef895f3eb3ec4adf7b",
+      "mesh": "data/meshes/annular_2p0mm_clearance_2p5mm.msh",
+      "archived_inputs": {
+        "case.yaml": "c35a51ae0e20d4660d90b132d5c8c6e4bb7d34148dd9d80d7bb16f5499d2592c",
+        "history.csv": "85f7c9b0787f207320dbec0c706b070840fdb814f8ced40d7b3b88f8d2a8ba53",
+        "mesh.msh": "1bcb6907f5a55e1a92d6b0a4162e41e9d0bb22f38f7da4ef895f3eb3ec4adf7b",
+        "mesh_summary.json": "c72c461d99b33e7389c8c8ba16cef9afbd19b59fb3b3c8475ca7e396a552d516",
+        "summary.json": "7f4ccc6f23e237bdb3c838cd855c74d6a12b7f181ab0a154749e827adb67f7d7"
+      }
+    },
+    "radial_clearance_7p5mm": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "6a1e3218507dfc0238885efca8b643d43a51824d20b057559f28bece5ddb4a7e",
+      "mesh_sha256": "04d72e4802105a243302a75d41c4398d80d9b7d5e7380d0837041640c35f311f",
+      "mesh": "data/meshes/annular_2p0mm_clearance_7p5mm.msh",
+      "archived_inputs": {
+        "case.yaml": "6a1e3218507dfc0238885efca8b643d43a51824d20b057559f28bece5ddb4a7e",
+        "history.csv": "6563b90afb62b05b04a65ace9122a2914955f4e60ff868ac30e346ae0cfcaa9e",
+        "mesh.msh": "04d72e4802105a243302a75d41c4398d80d9b7d5e7380d0837041640c35f311f",
+        "mesh_summary.json": "6d43ed9f66d0ddf23a3094c113c3b285d1c7b3838b323cc755c48e39475e8fa3",
+        "summary.json": "4016feceb4253fc6a8339147d54b3cd47d429c7d7e65f0e5fe47d17029d9734b"
+      }
+    },
+    "reference_1p2mm": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "1d776d6b0bc844dec161b1ffb0e8e2f382e0460e79a1eea678f1e15689870cb3",
+      "mesh_sha256": "6468caf0f2bb3b3975f8e2b8ddbdaeb918df5fa4af4ddceec958e789b53f6a92",
+      "mesh": "data/meshes/annular_1p2mm.msh",
+      "archived_inputs": {
+        "case.yaml": "1d776d6b0bc844dec161b1ffb0e8e2f382e0460e79a1eea678f1e15689870cb3",
+        "history.csv": "519dac411344e6a66be19c43f7891d31ea9cdfe5cb711f264a9d928b906730a6",
+        "mesh.msh": "6468caf0f2bb3b3975f8e2b8ddbdaeb918df5fa4af4ddceec958e789b53f6a92",
+        "mesh_summary.json": "3b8b75195243042199e9e9745dda6afa76281939fd60f8a2549f9c798883f3b1",
+        "summary.json": "5f52ef71216b0e1cd11dbf51bd5ff0c2a72e3ec2659a9268b9f2c07c33ebd2eb"
+      }
+    },
+    "reference_1p5mm": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 8,
+      "archived_configuration_sha256": "7e556cac5c4b6fd3e56aa88052f4cf560386d35dba961616fbf320444aabffc1",
+      "mesh_sha256": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0",
+      "mesh": "data/meshes/annular_1p5mm.msh",
+      "archived_inputs": {
+        "case.yaml": "7e556cac5c4b6fd3e56aa88052f4cf560386d35dba961616fbf320444aabffc1",
+        "history.csv": "2010afd42c0a0357c448cdbe189b837eca9140227f31b99f4ec7a44e8b038f07",
+        "mesh.msh": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0",
+        "mesh_summary.json": "7f65f2f8f51c4d120ee2e8a5f08812a957d9acc5095229a2a2af733c2cc7ec14",
+        "summary.json": "afe5b925cbfd4a0508c1a687929316841aac4a20d235be811a3176fb11085f4e"
+      }
+    },
+    "reference_1p5mm_dt_10s": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 8,
+      "archived_configuration_sha256": "8a604be6193a4801afebd3c9d44b20eea004b5e14bcaca2abbe4ab37d186df08",
+      "mesh_sha256": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0",
+      "mesh": "data/meshes/annular_1p5mm.msh",
+      "archived_inputs": {
+        "case.yaml": "8a604be6193a4801afebd3c9d44b20eea004b5e14bcaca2abbe4ab37d186df08",
+        "history.csv": "c418da5265d2621b20fd1b5589a41eabf8899d30fd2c965c7828c73e1a448722",
+        "mesh.msh": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0",
+        "mesh_summary.json": "7f65f2f8f51c4d120ee2e8a5f08812a957d9acc5095229a2a2af733c2cc7ec14",
+        "summary.json": "0ebf98167844edd2ff96846a884478ac75a173a8d6e809d367dc21d2f301e118"
+      }
+    },
+    "reference_1p5mm_dt_2p5s": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "cd445303a47fa503ea0bbef4910aec77c424b3a72cdb8b7602ee532b8a71f0d8",
+      "mesh_sha256": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0",
+      "mesh": "data/meshes/annular_1p5mm.msh",
+      "archived_inputs": {
+        "case.yaml": "cd445303a47fa503ea0bbef4910aec77c424b3a72cdb8b7602ee532b8a71f0d8",
+        "history.csv": "c6a8ebe0de92730c3607e23b2c234c38d9b4b0d74c51139cd2a954a174dfae5e",
+        "mesh.msh": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0",
+        "mesh_summary.json": "671fbfab802c35a1391d0709738cd97a6697b912467a24576b52a70fcc96c56e",
+        "summary.json": "8c40f76c599b1716134b6134c0aef88a3862023356f465a5504df5716521040e"
+      }
+    },
+    "reference_dt_10s": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 8,
+      "archived_configuration_sha256": "884a7065e0a04cea7beac0b88934909e3c17137727b7c07834de7c14ff12a382",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "884a7065e0a04cea7beac0b88934909e3c17137727b7c07834de7c14ff12a382",
+        "history.csv": "44a5aceea8452c5f979c8bc72c816577a9ae52d40cfbefb78c473026155465f0",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "7bd5e5b4fdf72898da2fd110e0b54504c890f500a7b8547b339e64b72344e929",
+        "summary.json": "8163edd62f85e127b62a80c0d6bc4ecf343b4393a5426ecce9d4c79874dd826a"
+      }
+    },
+    "reference_dt_2p5s": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 8,
+      "archived_configuration_sha256": "38f332278acf7ed1850b34edf8b817d7790c7b495394d04f0e6af01c309c84c5",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "38f332278acf7ed1850b34edf8b817d7790c7b495394d04f0e6af01c309c84c5",
+        "history.csv": "39e33ca4647eebd8930490824edc02b722fe82a5a213edd8e6b4ee1b484dc8f2",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "7bd5e5b4fdf72898da2fd110e0b54504c890f500a7b8547b339e64b72344e929",
+        "summary.json": "9080d6d87bb9bcc2bc1545add8e036dc2e86b513e532cd02137520a66bd8a0f2"
+      }
+    },
+    "streamline_diffusion_0p5": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "a63965438afe9dfbb7c3956179d0bf29b0005a77b36c493aae7fe56901d0cfa3",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "a63965438afe9dfbb7c3956179d0bf29b0005a77b36c493aae7fe56901d0cfa3",
+        "history.csv": "6a6842137ac097a755d0f90b6b5ba643acc492a6657bef22cf35f5afe5ba4cdb",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "3ab6a5b37d7c2b74aee8674e3f08e24c5eaf0dd4bf7e2490affd45aab36ce9d0",
+        "summary.json": "d72fb6c162ee36807ed714b0af852ced559a7f02fa5a81cfe5005c1d47b0bc64"
+      }
+    },
+    "transverse_gravity": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 8,
+      "archived_configuration_sha256": "b89c3c94b2ba5958c2ea1bb58a83f26a17eb645314c9c3deeae8caaaaa1e69e8",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "b89c3c94b2ba5958c2ea1bb58a83f26a17eb645314c9c3deeae8caaaaa1e69e8",
+        "history.csv": "14ac3485d9bdae24a41ad2dffef2a6debbc46fd582307065b4d4681de0ebb702",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "7bd5e5b4fdf72898da2fd110e0b54504c890f500a7b8547b339e64b72344e929",
+        "summary.json": "2375f03989b0cd7bf991e9ee60e615e48a8b19d695538f2918942fa71bffde90"
+      }
+    },
+    "zero_latent_heat": {
+      "kind": "battery",
+      "status": "complete",
+      "duration_s": 3600.0,
+      "last_time_s": 3600.0,
+      "original_mpi_ranks": 8,
+      "archived_configuration_sha256": "ef0d3e52a6aafd2a7e3c168067c507933b624ab5bd8eb7d84b640e84ae5bf018",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "ef0d3e52a6aafd2a7e3c168067c507933b624ab5bd8eb7d84b640e84ae5bf018",
+        "history.csv": "58247b5ece67ee2a5f3db2941501ae0e8542efc2ab4c2b7eba26bb3ad381f4d0",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "7bd5e5b4fdf72898da2fd110e0b54504c890f500a7b8547b339e64b72344e929",
+        "summary.json": "e51eb98434664638f8a3530619c720912d073211fe1393cda4b10d4fb775da2a"
+      }
+    },
+    "streamline_diffusion_0": {
+      "kind": "battery",
+      "status": "failed",
+      "duration_s": 3600.0,
+      "last_time_s": 2581.498785182952,
+      "original_mpi_ranks": 10,
+      "archived_configuration_sha256": "56b7c7855debef185fce064d68215f5199481cc8d0fcf46290e1c19965c055ba",
+      "mesh_sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+      "mesh": "data/meshes/annular_2p0mm.msh",
+      "archived_inputs": {
+        "case.yaml": "56b7c7855debef185fce064d68215f5199481cc8d0fcf46290e1c19965c055ba",
+        "history.csv": "f872ea36479ae5a09a424f141cf03b06992c79deadb7ca6ab81af1bd62a7635d",
+        "mesh.msh": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84",
+        "mesh_summary.json": "3ab6a5b37d7c2b74aee8674e3f08e24c5eaf0dd4bf7e2490affd45aab36ce9d0"
+      }
+    },
+    "faden_cavity": {
+      "kind": "faden",
+      "status": "failed",
+      "duration_s": 14400.0,
+      "last_time_s": 13418.875019494684,
+      "original_mpi_ranks": 8,
+      "parameters": {
+        "kind": "faden",
+        "n": 10,
+        "dt": 5.0,
+        "width": 0.2,
+        "duration": 14400.0,
+        "output": 3600.0
+      },
+      "archived_inputs": {
+        "benchmark_config.json": "ef3c8d1d81825d5d89305dcecc2ef586d4ed290709a61fb49ee6a5e765b76a1c",
+        "history.csv": "befa0826e2517c6f282bd8ee5be93268668af30ff5881dbfb544b94d3c01ba34",
+        "mesh.msh": "33c6fa5854271466a73eeb8f99114759ce79878043a21b790c2c4941083ba242",
+        "queue_config.json": "944f8320ea8dc912c88a609b797750bb6d81a40b6bb5fb92c6710c76aeedb67f"
+      }
+    },
+    "faden_cavity_repeat": {
+      "kind": "faden",
+      "status": "failed",
+      "duration_s": 14400.0,
+      "last_time_s": 9110.502580075809,
+      "original_mpi_ranks": 10,
+      "parameters": {
+        "kind": "faden",
+        "n": 10,
+        "dt": 5.0,
+        "width": 0.2,
+        "duration": 14400.0,
+        "output": 3600.0
+      },
+      "archived_inputs": {
+        "benchmark_config.json": "855c65f1a3f623ad7658a28374cd8a72f117e4d3ca96e339a775b1e860e61d5b",
+        "history.csv": "cbdef6b4dff34e5226c9bc4e2828f55cea9400c535df3465732e807d05670d1e",
+        "mesh.msh": "33c6fa5854271466a73eeb8f99114759ce79878043a21b790c2c4941083ba242",
+        "queue_config.json": "944f8320ea8dc912c88a609b797750bb6d81a40b6bb5fb92c6710c76aeedb67f"
+      }
+    },
+    "sensible_heat": {
+      "kind": "sensible",
+      "status": "complete",
+      "duration_s": 1800.0,
+      "last_time_s": 1800.0,
+      "original_mpi_ranks": 8,
+      "parameters": {
+        "kind": "sensible",
+        "n": 80,
+        "dt": 5.0,
+        "width": 0.2,
+        "duration": 1800.0,
+        "output": 300.0
+      },
+      "archived_inputs": {
+        "benchmark_comparison.csv": "78a1194c20b763cdadaef48e2c6805eb090f5a5dad1f2be5d5e8effd7d7717e5",
+        "benchmark_config.json": "f5777ddf13807d42c91ee6c49e57dfd38106c6c3dd7b18565e4771de48e05664",
+        "benchmark_profiles.csv": "3317893cdfba54a27349a5dd462e5c7ac79d96b4a94e591236abc69c47d1bfc9",
+        "history.csv": "2379b80e2797aca7c1c5fd88f43a231e79c082f4e0d0bfc03eb228c9b53d26f8",
+        "mesh.msh": "92fc0f4dacfa9913308c87accd4f148a3155c28672b353c0e2769a4edeab00f3",
+        "queue_config.json": "c444189781315dcc451561aeb92265f8d121f9ff439af9b06605f8493ff80ccd",
+        "summary.json": "81c47a5b9c6d0acf05a2b57271567ab369521b19f220bd0653dd704b1b37c5dc"
+      }
+    },
+    "stefan_240": {
+      "kind": "stefan",
+      "status": "complete",
+      "duration_s": 1800.0,
+      "last_time_s": 1800.0,
+      "original_mpi_ranks": 8,
+      "parameters": {
+        "kind": "stefan",
+        "n": 240,
+        "dt": 1.25,
+        "width": 0.125,
+        "duration": 1800.0,
+        "output": 300.0
+      },
+      "archived_inputs": {
+        "benchmark_comparison.csv": "213ba6621fce40cfd4479102d09ebecedec3adea817b1140cd9f3143ff2a8249",
+        "benchmark_config.json": "f6e15d76221ef949c7938d019483dfdb3aeb6a83c7e891097af964af07ba661f",
+        "benchmark_profiles.csv": "ad1438ec7f623bc656e45a820d97e7a4f3e333a858c615db9dee9362515a36a5",
+        "history.csv": "f328ecaf1d6dfd4d0fddeb9c93ba148e0b1d1fc311d21f0c3df0f42388193fff",
+        "mesh.msh": "0623c7cf406eec575ec70fada4c1f7f56f2d4e5a8fea66367188723714e4c698",
+        "queue_config.json": "f93954851876b3de8ee9bb2be678c4c096e49269ae49911d274420f108919e1f",
+        "summary.json": "7809a05abf10395b9e18113fac20326f7019718b179e54664a09fa36235e0a13"
+      }
+    },
+    "stefan_160": {
+      "kind": "stefan",
+      "status": "complete",
+      "duration_s": 1800.0,
+      "last_time_s": 1800.0,
+      "original_mpi_ranks": 8,
+      "parameters": {
+        "kind": "stefan",
+        "n": 160,
+        "dt": 2.5,
+        "width": 0.25,
+        "duration": 1800.0,
+        "output": 300.0
+      },
+      "archived_inputs": {
+        "benchmark_comparison.csv": "d841b067ac3e02fed7b8a1793466127bd9fd94c8f573325925dd27e8a2432677",
+        "benchmark_config.json": "d82bc085e911474169f92557c4fbc3feaeb9d7487332cfb8f53fe4fb82ed37d8",
+        "benchmark_profiles.csv": "36588f1267c326b04b5ec8d0a27d2d50f0d0261741fb4a94dd9d6de21e105c24",
+        "history.csv": "b311f10844232180e82f69d91b3ef6898f1425a9d8bcb1793d62f705f96be0c0",
+        "mesh.msh": "8a8163356457c1bfe010441501bb6d046bd473ae929b035f4b16f0e4c7e994a7",
+        "queue_config.json": "2185b11973e9474163236d4d40f9ece29e5fb32c722d675d1e83bdeea96cba46",
+        "summary.json": "48b9527c63709e0f6b067e4f15921c8f83773c6c9792bf826d58099fcbbc22bb"
+      }
+    },
+    "stefan_80": {
+      "kind": "stefan",
+      "status": "complete",
+      "duration_s": 1800.0,
+      "last_time_s": 1800.0,
+      "original_mpi_ranks": 8,
+      "parameters": {
+        "kind": "stefan",
+        "n": 80,
+        "dt": 5.0,
+        "width": 0.5,
+        "duration": 1800.0,
+        "output": 300.0
+      },
+      "archived_inputs": {
+        "benchmark_comparison.csv": "85b63ce9094eb2acdd7b617f4c0473a30a893aa5f2c68bc611da2d22a421d85e",
+        "benchmark_config.json": "0999a8ea1df0a2c6b98285d7e28183716b95f23f8dd90cfcab21684a33a2eaae",
+        "benchmark_profiles.csv": "248afb88e213350de2b77c7db463d9c3aab0d967d953150cf45f7074752960b0",
+        "history.csv": "63d4593fb7c99228e89fa9b75932a3a53def3ae205771c607d056a914e04643d",
+        "mesh.msh": "92fc0f4dacfa9913308c87accd4f148a3155c28672b353c0e2769a4edeab00f3",
+        "queue_config.json": "9dc6ec4ef9c3e5438225f739564a7976f548f6c8d2164973af93b38ddefd9eb2",
+        "summary.json": "bd7de268deb822ba848feb92d6c1181a7fda20e344f3a5059d771e7782ab20a4"
+      }
+    }
+  },
+  "figures": {
+    "analytical_verification.png": {
+      "sha256": "20bc4c04356c8ab8d72674568a26cd0dec1f2f90fee389a8352f05d6a53b8a52",
+      "components": [
+        {
+          "component": "representative_mesh_refinement_sections",
+          "sha256": "5cccb481528c26394d72b17a6810a6c1b77ae4e3346b5d714bcb66108f013051",
+          "title": "Battery mesh sections",
+          "source_runs": [
+            "reference",
+            "reference_1p5mm",
+            "reference_1p2mm"
+          ],
+          "source_files": [
+            {
+              "path": "runs/reference/case.yaml",
+              "sha256": "c44f065cd9de431101045a7b1ab656532b1de3aef3da4950e7bd47d5f22eb5b8"
+            },
+            {
+              "path": "runs/reference/fields.h5",
+              "sha256": "c1b6c0fe0639593c4e4bc73a48fefd17ba5a92b8aa3d63d876d83900a829b93d"
+            },
+            {
+              "path": "runs/reference/fields.xdmf",
+              "sha256": "cd615433e83cb47c1e121d2604bd058e55d538d77873820645095792ad71a041"
+            },
+            {
+              "path": "runs/reference/history.csv",
+              "sha256": "261c867d5b34189d1ecfa07970f01032b5e049b9b2d321134b1fc96674efc489"
+            },
+            {
+              "path": "runs/reference/mesh.msh",
+              "sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84"
+            },
+            {
+              "path": "runs/reference/mesh_summary.json",
+              "sha256": "7bd5e5b4fdf72898da2fd110e0b54504c890f500a7b8547b339e64b72344e929"
+            },
+            {
+              "path": "runs/reference/summary.json",
+              "sha256": "841389c991c2f7a313a8c6dc2f5003cf6932a6e499cab9a14a60e8ac208a1838"
+            },
+            {
+              "path": "runs/reference_1p2mm/case.yaml",
+              "sha256": "1d776d6b0bc844dec161b1ffb0e8e2f382e0460e79a1eea678f1e15689870cb3"
+            },
+            {
+              "path": "runs/reference_1p2mm/fields.h5",
+              "sha256": "16eaff88796abf76cddf3eea09bfa41b3015184bb1114c396878d4c2452b6aea"
+            },
+            {
+              "path": "runs/reference_1p2mm/fields.xdmf",
+              "sha256": "a5035e51adc85960c995c9a68f2db6a589d0407c026bef6614181c3419cb6382"
+            },
+            {
+              "path": "runs/reference_1p2mm/history.csv",
+              "sha256": "519dac411344e6a66be19c43f7891d31ea9cdfe5cb711f264a9d928b906730a6"
+            },
+            {
+              "path": "runs/reference_1p2mm/mesh.msh",
+              "sha256": "6468caf0f2bb3b3975f8e2b8ddbdaeb918df5fa4af4ddceec958e789b53f6a92"
+            },
+            {
+              "path": "runs/reference_1p2mm/mesh_summary.json",
+              "sha256": "3b8b75195243042199e9e9745dda6afa76281939fd60f8a2549f9c798883f3b1"
+            },
+            {
+              "path": "runs/reference_1p2mm/summary.json",
+              "sha256": "5f52ef71216b0e1cd11dbf51bd5ff0c2a72e3ec2659a9268b9f2c07c33ebd2eb"
+            },
+            {
+              "path": "runs/reference_1p5mm/case.yaml",
+              "sha256": "7e556cac5c4b6fd3e56aa88052f4cf560386d35dba961616fbf320444aabffc1"
+            },
+            {
+              "path": "runs/reference_1p5mm/fields.h5",
+              "sha256": "d1aa841cb130a54ed906e08770106d6fe18d006991fb436a739a201c74b2dd95"
+            },
+            {
+              "path": "runs/reference_1p5mm/fields.xdmf",
+              "sha256": "cff0c2c2c793516f7ce3c2e787897d4a4bc35f1513a67f578131a4c49b989448"
+            },
+            {
+              "path": "runs/reference_1p5mm/history.csv",
+              "sha256": "2010afd42c0a0357c448cdbe189b837eca9140227f31b99f4ec7a44e8b038f07"
+            },
+            {
+              "path": "runs/reference_1p5mm/mesh.msh",
+              "sha256": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0"
+            },
+            {
+              "path": "runs/reference_1p5mm/mesh_summary.json",
+              "sha256": "7f65f2f8f51c4d120ee2e8a5f08812a957d9acc5095229a2a2af733c2cc7ec14"
+            },
+            {
+              "path": "runs/reference_1p5mm/summary.json",
+              "sha256": "afe5b925cbfd4a0508c1a687929316841aac4a20d235be811a3176fb11085f4e"
+            }
+          ],
+          "analysis": {
+            "panel_order": [
+              "reference",
+              "reference_1p5mm",
+              "reference_1p2mm"
+            ],
+            "cells": [
+              28979,
+              68471,
+              131251
+            ],
+            "slice": "longitudinal midpoint; lines are plane/tet intersections, not original tetra faces"
+          },
+          "settings": {
+            "paper": "#FEFEFA",
+            "ink": "#242826",
+            "secondary": "#626862",
+            "rules": "#D9DCD6",
+            "colors": [
+              "#0072B2",
+              "#D55E00",
+              "#009E73",
+              "#CC79A7",
+              "#6F4C9B",
+              "#B8860B",
+              "#626862"
+            ],
+            "temperature": "inferno",
+            "fraction": "cividis",
+            "velocity": "viridis",
+            "difference": "RdBu_r",
+            "font": "DejaVu Sans",
+            "dpi": 350,
+            "accent": "#344E5C"
+          },
+          "axes": [
+            {
+              "xlabel": "",
+              "ylabel": "",
+              "xlim": [
+                -13.999999996428489,
+                13.99999999485773
+              ],
+              "ylim": [
+                -5.000000000000001,
+                70.0
+              ],
+              "series": []
+            },
+            {
+              "xlabel": "",
+              "ylabel": "",
+              "xlim": [
+                -13.99999995657597,
+                13.99999901253102
+              ],
+              "ylim": [
+                -5.000000000000001,
+                70.0
+              ],
+              "series": []
+            },
+            {
+              "xlabel": "",
+              "ylabel": "",
+              "xlim": [
+                -13.999999997876447,
+                13.999999997580023
+              ],
+              "ylim": [
+                -5.000000000000001,
+                70.0
+              ],
+              "series": []
+            }
+          ],
+          "software": {
+            "python": "3.13.5",
+            "numpy": "2.3.5",
+            "scipy": "1.17.0",
+            "pandas": "2.2.3",
+            "matplotlib": "3.10.8",
+            "h5py": "3.15.1"
+          }
+        },
+        {
+          "component": "stefan_combined_refinement_errors",
+          "sha256": "210bd456a0ee179b0a27e1f6271bf9a5470554f8e9bc085d7d6db4c88e248795",
+          "title": "Stefan benchmark errors",
+          "source_runs": [
+            "stefan_160",
+            "stefan_240",
+            "stefan_80"
+          ],
+          "source_files": [
+            {
+              "path": "cases/reference.yaml",
+              "sha256": "c44f065cd9de431101045a7b1ab656532b1de3aef3da4950e7bd47d5f22eb5b8"
+            },
+            {
+              "path": "runs/stefan_160/benchmark_config.json",
+              "archived_sha256": "d82bc085e911474169f92557c4fbc3feaeb9d7487332cfb8f53fe4fb82ed37d8",
+              "analysis_sha256": "e8c7c419f70454247dbe2194ee88924a90fd8a18d67a19ed5e273e7357f76777",
+              "note": "Reference and output paths normalized for offline analysis."
+            },
+            {
+              "path": "runs/stefan_160/history.csv",
+              "sha256": "b311f10844232180e82f69d91b3ef6898f1425a9d8bcb1793d62f705f96be0c0"
+            },
+            {
+              "path": "runs/stefan_160/mesh.msh",
+              "sha256": "8a8163356457c1bfe010441501bb6d046bd473ae929b035f4b16f0e4c7e994a7"
+            },
+            {
+              "path": "runs/stefan_160/sample_00000.npz",
+              "sha256": "3ad65a23b3e401410a7ee9858dc0e02ab05c2e0fab20a8ad6200e0e65439bdc6"
+            },
+            {
+              "path": "runs/stefan_160/sample_00300.npz",
+              "sha256": "8475e23dbe08a3bd3c3172a29db33f08ac5f93a1fe594fe4f01338ab7e71f7a9"
+            },
+            {
+              "path": "runs/stefan_160/sample_00600.npz",
+              "sha256": "8fccfd67b3abc1274f6bf1895773d10213375336851c86deee2e458a25140ea9"
+            },
+            {
+              "path": "runs/stefan_160/sample_00900.npz",
+              "sha256": "b3911bc07de2df71b602569497b232119b98d48e7e58bbf29707fb5c4422fa94"
+            },
+            {
+              "path": "runs/stefan_160/sample_01200.npz",
+              "sha256": "d8d8b551561ddb0baff7704bd7b0ef16d7f0b2fb5fdd739d5ddf438e6ba18b7e"
+            },
+            {
+              "path": "runs/stefan_160/sample_01500.npz",
+              "sha256": "8d13c58cad0efd826657d43f320825515cb45c208ee11582e182fdb601bf9a83"
+            },
+            {
+              "path": "runs/stefan_160/sample_01800.npz",
+              "sha256": "673ec7123a07b3fcd4dfeda2d1741cc647506fd1901fcce20c660927df5ecd54"
+            },
+            {
+              "path": "runs/stefan_160/summary.json",
+              "sha256": "48b9527c63709e0f6b067e4f15921c8f83773c6c9792bf826d58099fcbbc22bb"
+            },
+            {
+              "path": "runs/stefan_240/benchmark_config.json",
+              "archived_sha256": "f6e15d76221ef949c7938d019483dfdb3aeb6a83c7e891097af964af07ba661f",
+              "analysis_sha256": "8cc47c9846fe4f6c1be591b79be843340dacb0af122b36ef881e3b8d8ff4fea1",
+              "note": "Reference and output paths normalized for offline analysis."
+            },
+            {
+              "path": "runs/stefan_240/history.csv",
+              "sha256": "f328ecaf1d6dfd4d0fddeb9c93ba148e0b1d1fc311d21f0c3df0f42388193fff"
+            },
+            {
+              "path": "runs/stefan_240/mesh.msh",
+              "sha256": "0623c7cf406eec575ec70fada4c1f7f56f2d4e5a8fea66367188723714e4c698"
+            },
+            {
+              "path": "runs/stefan_240/sample_00000.npz",
+              "sha256": "d74e5d701334dfa7817f1d2e35a868ff35a39ac89eaeb5b9048fe76d7a2889a9"
+            },
+            {
+              "path": "runs/stefan_240/sample_00300.npz",
+              "sha256": "f06caa51fd0e582cd0f19f3dbd53324972c4dbea0581b00747923940f3f8730b"
+            },
+            {
+              "path": "runs/stefan_240/sample_00600.npz",
+              "sha256": "6394b6ae8425b2ade86401798135783b1244deea6896dbefb30b93fc738d8a4c"
+            },
+            {
+              "path": "runs/stefan_240/sample_00900.npz",
+              "sha256": "3c15a1061baf427ca59bcfe1ec4f4622f7a95b5c02d99f01949120151eaf2d5b"
+            },
+            {
+              "path": "runs/stefan_240/sample_01200.npz",
+              "sha256": "52a8a73c496bafe08ff27a456c9c06f061aaf0ff020299d64cfbf2f61ec89226"
+            },
+            {
+              "path": "runs/stefan_240/sample_01500.npz",
+              "sha256": "26a22d04287ce958d2061955f70ae81a1cc2419efab25e595f50f7d11fc525f6"
+            },
+            {
+              "path": "runs/stefan_240/sample_01800.npz",
+              "sha256": "0c3583af2e92bbe70eedb6c7ac9e307a89d7b72a3ef3004cb489d1a686c43dcb"
+            },
+            {
+              "path": "runs/stefan_240/summary.json",
+              "sha256": "7809a05abf10395b9e18113fac20326f7019718b179e54664a09fa36235e0a13"
+            },
+            {
+              "path": "runs/stefan_80/benchmark_config.json",
+              "archived_sha256": "0999a8ea1df0a2c6b98285d7e28183716b95f23f8dd90cfcab21684a33a2eaae",
+              "analysis_sha256": "93c875c13510aa1074833fe12bdb42eb7daece37f8f8701db2ae81091f1d6805",
+              "note": "Reference and output paths normalized for offline analysis."
+            },
+            {
+              "path": "runs/stefan_80/history.csv",
+              "sha256": "63d4593fb7c99228e89fa9b75932a3a53def3ae205771c607d056a914e04643d"
+            },
+            {
+              "path": "runs/stefan_80/mesh.msh",
+              "sha256": "92fc0f4dacfa9913308c87accd4f148a3155c28672b353c0e2769a4edeab00f3"
+            },
+            {
+              "path": "runs/stefan_80/sample_00000.npz",
+              "sha256": "6b3cae42040d60be8d72c5566414391e72a2930b8e03b96be97a5bc79479a548"
+            },
+            {
+              "path": "runs/stefan_80/sample_00300.npz",
+              "sha256": "6044ba90c93b67915de1ed166ac5b86c34f0dd71c6028d1ae433db2d3362f38f"
+            },
+            {
+              "path": "runs/stefan_80/sample_00600.npz",
+              "sha256": "292222abbdf1f19c4e09653134a3bdbec24ef363c14ffcf89a6b0ea67749885d"
+            },
+            {
+              "path": "runs/stefan_80/sample_00900.npz",
+              "sha256": "fb5e6cc011317169d52f5c0ec5a1d158e37f551bffe35dab886155a4b4ccb1a9"
+            },
+            {
+              "path": "runs/stefan_80/sample_01200.npz",
+              "sha256": "6f13ad2e84aabbc69d5a81bf96337d3d8b8f97585b020fd9be780d06961deecf"
+            },
+            {
+              "path": "runs/stefan_80/sample_01500.npz",
+              "sha256": "8d12188d1b5d60388a6d49e561f299a7d7fa4e32317e924515b2513f076441bf"
+            },
+            {
+              "path": "runs/stefan_80/sample_01800.npz",
+              "sha256": "edef6d3c7482d97498d9e040199c32284bc881f3afffe31d51516f9fd664808e"
+            },
+            {
+              "path": "runs/stefan_80/summary.json",
+              "sha256": "bd7de268deb822ba848feb92d6c1181a7fda20e344f3a5059d771e7782ab20a4"
+            }
+          ],
+          "analysis": {
+            "refinement": "co-refinement; not observed spatial order"
+          },
+          "settings": {
+            "paper": "#FEFEFA",
+            "ink": "#242826",
+            "secondary": "#626862",
+            "rules": "#D9DCD6",
+            "colors": [
+              "#0072B2",
+              "#D55E00",
+              "#009E73",
+              "#CC79A7",
+              "#6F4C9B",
+              "#B8860B",
+              "#626862"
+            ],
+            "temperature": "inferno",
+            "fraction": "cividis",
+            "velocity": "viridis",
+            "difference": "RdBu_r",
+            "font": [
+              "Inter",
+              "IBM Plex Sans",
+              "DejaVu Sans"
+            ],
+            "dpi": 350,
+            "accent": "#344E5C"
+          },
+          "axes": [
+            {
+              "xlabel": "Axial spacing [mm]",
+              "ylabel": "Final front error [%]",
+              "xlim": [
+                0.15775847044002653,
+                0.5282336542747689
+              ],
+              "ylim": [
+                0.047482304863105666,
+                0.23677361252729112
+              ],
+              "series": []
+            },
+            {
+              "xlabel": "Axial spacing [mm]",
+              "ylabel": "Final temperature RMSE [K]",
+              "xlim": [
+                0.15775847044002653,
+                0.5282336542747689
+              ],
+              "ylim": [
+                0.006225218529552369,
+                0.022108180111192095
+              ],
+              "series": []
+            }
+          ],
+          "software": {
+            "python": "3.13.5",
+            "numpy": "2.3.5",
+            "scipy": "1.17.0",
+            "pandas": "2.2.3",
+            "matplotlib": "3.10.8",
+            "h5py": "3.15.1"
+          }
+        }
+      ]
+    },
+    "battery_melting_and_convection.png": {
+      "sha256": "db90b808ce3639192de4009eda7a37a1b9a69512f3f58c3084c2d08100f1fe59",
+      "components": [
+        {
+          "component": "three_dimensional_battery_melting_and_convection_hero",
+          "sha256": "db90b808ce3639192de4009eda7a37a1b9a69512f3f58c3084c2d08100f1fe59",
+          "title": "",
+          "source_runs": [
+            "reference_1p5mm_dt_2p5s"
+          ],
+          "source_files": [
+            {
+              "path": "runs/reference_1p5mm_dt_2p5s/case.yaml",
+              "sha256": "cd445303a47fa503ea0bbef4910aec77c424b3a72cdb8b7602ee532b8a71f0d8"
+            },
+            {
+              "path": "runs/reference_1p5mm_dt_2p5s/fields.h5",
+              "sha256": "faa6b925b55242d94804fdf4fbc75fcb1b917cde96810faf5d17bfd28e97843e"
+            },
+            {
+              "path": "runs/reference_1p5mm_dt_2p5s/fields.xdmf",
+              "sha256": "cff0c2c2c793516f7ce3c2e787897d4a4bc35f1513a67f578131a4c49b989448"
+            },
+            {
+              "path": "runs/reference_1p5mm_dt_2p5s/history.csv",
+              "sha256": "c6a8ebe0de92730c3607e23b2c234c38d9b4b0d74c51139cd2a954a174dfae5e"
+            },
+            {
+              "path": "runs/reference_1p5mm_dt_2p5s/mesh.msh",
+              "sha256": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0"
+            },
+            {
+              "path": "runs/reference_1p5mm_dt_2p5s/mesh_summary.json",
+              "sha256": "671fbfab802c35a1391d0709738cd97a6697b912467a24576b52a70fcc96c56e"
+            },
+            {
+              "path": "runs/reference_1p5mm_dt_2p5s/summary.json",
+              "sha256": "8c40f76c599b1716134b6134c0aef88a3862023356f465a5504df5716521040e"
+            }
+          ],
+          "analysis": {
+            "time_s": 2160.0,
+            "native_liquid_fraction": 0.5561588238099128,
+            "selection": "nearest intermediate exported frame to 55% liquid fraction",
+            "composition": "orthographic clipped 3D geometry plus matched longitudinal velocity section",
+            "elevation_deg": 31,
+            "azimuth_deg": -43,
+            "roll_deg": 12,
+            "clip_plane_y_m": -2.536462448457104e-08,
+            "iso_temperature_K": 301.15,
+            "iso_definition": "T=Tm, equivalent to liquid fraction 0.5",
+            "temperature_limits_C": [
+              30.586252947266473,
+              39.19424622856309
+            ],
+            "velocity_limits_mm_s": [
+              0.0,
+              1.323505929079362
+            ],
+            "flow": "streamlines of projected P1 velocity on T>=Tm support; speed colours are full P1 vector norm; not 3D trajectories",
+            "temperature_surface": "face average P1 nodal temperature",
+            "shell_render": "actual cut perimeter and outer end-rim edges only",
+            "iso_opacity": 1.0,
+            "phase_surface_color": "#D55E00",
+            "physical_aspect_ratio": true
+          },
+          "settings": {
+            "paper": "#FEFEFA",
+            "ink": "#242826",
+            "secondary": "#626862",
+            "rules": "#D9DCD6",
+            "colors": [
+              "#0072B2",
+              "#D55E00",
+              "#009E73",
+              "#CC79A7",
+              "#6F4C9B",
+              "#B8860B",
+              "#626862"
+            ],
+            "temperature": "inferno",
+            "fraction": "cividis",
+            "velocity": "viridis",
+            "difference": "RdBu_r",
+            "font": "DejaVu Sans",
+            "dpi": 350,
+            "accent": "#344E5C"
+          },
+          "axes": [
+            {
+              "xlabel": "",
+              "ylabel": "",
+              "xlim": [
+                -14.0,
+                14.0
+              ],
+              "ylim": [
+                -13.99999948141536,
+                13.99994855216639
+              ],
+              "series": []
+            },
+            {
+              "xlabel": "",
+              "ylabel": "",
+              "xlim": [
+                -13.99999995657597,
+                13.99999901253102
+              ],
+              "ylim": [
+                -5.000000000000001,
+                70.0
+              ],
+              "series": []
+            },
+            {
+              "xlabel": "Battery temperature [\u00b0C]",
+              "ylabel": "",
+              "xlim": [
+                30.586252947266473,
+                39.19424622856309
+              ],
+              "ylim": [
+                0.0,
+                1.0
+              ],
+              "series": []
+            },
+            {
+              "xlabel": "Exported speed [mm/s]",
+              "ylabel": "",
+              "xlim": [
+                0.0,
+                1.323505929079362
+              ],
+              "ylim": [
+                0.0,
+                1.0
+              ],
+              "series": []
+            }
+          ],
+          "software": {
+            "python": "3.13.5",
+            "numpy": "2.3.5",
+            "scipy": "1.17.0",
+            "pandas": "2.2.3",
+            "matplotlib": "3.10.8",
+            "h5py": "3.15.1"
+          }
+        }
+      ]
+    },
+    "material_performance.png": {
+      "sha256": "738e73f3e268866ef38bffb82680fa5956da5b987afe3fed9230eeece500e512",
+      "components": [
+        {
+          "component": "pcm_material_final_temperature",
+          "sha256": "738e73f3e268866ef38bffb82680fa5956da5b987afe3fed9230eeece500e512",
+          "title": "",
+          "source_runs": [
+            "reference",
+            "eicosane",
+            "hexadecane",
+            "octadecane_double_conductivity"
+          ],
+          "source_files": [
+            {
+              "path": "runs/eicosane/case.yaml",
+              "sha256": "2badf315cb7fb47e28cd8a34a2a2c5f0f0d451c96096862848c541ee7d4d199e"
+            },
+            {
+              "path": "runs/eicosane/history.csv",
+              "sha256": "3e7839730905e42b3babe0ced74a221c8921abfa8767d12d47c2c9d3675f596f"
+            },
+            {
+              "path": "runs/eicosane/mesh.msh",
+              "sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84"
+            },
+            {
+              "path": "runs/eicosane/mesh_summary.json",
+              "sha256": "7bd5e5b4fdf72898da2fd110e0b54504c890f500a7b8547b339e64b72344e929"
+            },
+            {
+              "path": "runs/eicosane/summary.json",
+              "sha256": "49b369536df823b702582bb56ed590441a43e26065eb7c15873ba2829455782a"
+            },
+            {
+              "path": "runs/hexadecane/case.yaml",
+              "sha256": "8a792f30b9c800044936c02c02b8fcfd841898b42edc19441fa3181e05e2fdf3"
+            },
+            {
+              "path": "runs/hexadecane/history.csv",
+              "sha256": "adc166442b7a1b32695095f76a3553bd2a7fb7178dec2dbfe84e65cd24f9a2d7"
+            },
+            {
+              "path": "runs/hexadecane/mesh.msh",
+              "sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84"
+            },
+            {
+              "path": "runs/hexadecane/mesh_summary.json",
+              "sha256": "7bd5e5b4fdf72898da2fd110e0b54504c890f500a7b8547b339e64b72344e929"
+            },
+            {
+              "path": "runs/hexadecane/summary.json",
+              "sha256": "a5f061ae48e214997246912b4b264da96d8822792ff6d24a6b32e7a3d330979b"
+            },
+            {
+              "path": "runs/octadecane_double_conductivity/case.yaml",
+              "sha256": "52feb93879801e3cadf3537e66d2f82621218ea48f37b6bc08f622a319e25985"
+            },
+            {
+              "path": "runs/octadecane_double_conductivity/history.csv",
+              "sha256": "5c883c7441b9c778dfc5cc0dab8c7324ca23743960db7cf5d81c84e9db36b074"
+            },
+            {
+              "path": "runs/octadecane_double_conductivity/mesh.msh",
+              "sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84"
+            },
+            {
+              "path": "runs/octadecane_double_conductivity/mesh_summary.json",
+              "sha256": "3ab6a5b37d7c2b74aee8674e3f08e24c5eaf0dd4bf7e2490affd45aab36ce9d0"
+            },
+            {
+              "path": "runs/octadecane_double_conductivity/summary.json",
+              "sha256": "34f825b5139b93d0abce48de346140a52c004c4df93750d4135da07d7e4d6898"
+            },
+            {
+              "path": "runs/reference/case.yaml",
+              "sha256": "c44f065cd9de431101045a7b1ab656532b1de3aef3da4950e7bd47d5f22eb5b8"
+            },
+            {
+              "path": "runs/reference/history.csv",
+              "sha256": "261c867d5b34189d1ecfa07970f01032b5e049b9b2d321134b1fc96674efc489"
+            },
+            {
+              "path": "runs/reference/mesh.msh",
+              "sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84"
+            },
+            {
+              "path": "runs/reference/mesh_summary.json",
+              "sha256": "7bd5e5b4fdf72898da2fd110e0b54504c890f500a7b8547b339e64b72344e929"
+            },
+            {
+              "path": "runs/reference/summary.json",
+              "sha256": "841389c991c2f7a313a8c6dc2f5003cf6932a6e499cab9a14a60e8ac208a1838"
+            }
+          ],
+          "analysis": {},
+          "settings": {
+            "paper": "#FEFEFA",
+            "ink": "#242826",
+            "secondary": "#626862",
+            "rules": "#D9DCD6",
+            "colors": [
+              "#0072B2",
+              "#D55E00",
+              "#009E73",
+              "#CC79A7",
+              "#6F4C9B",
+              "#B8860B",
+              "#626862"
+            ],
+            "temperature": "inferno",
+            "fraction": "cividis",
+            "velocity": "viridis",
+            "difference": "RdBu_r",
+            "font": [
+              "Inter",
+              "IBM Plex Sans",
+              "DejaVu Sans"
+            ],
+            "dpi": 350,
+            "accent": "#344E5C"
+          },
+          "axes": [
+            {
+              "xlabel": "",
+              "ylabel": "Final maximum temperature [\u00b0C]",
+              "xlim": [
+                -0.5900000000000001,
+                3.5900000000000003
+              ],
+              "ylim": [
+                0.0,
+                59.30034114309861
+              ],
+              "series": []
+            }
+          ],
+          "software": {
+            "python": "3.13.5",
+            "numpy": "2.3.5",
+            "scipy": "1.17.0",
+            "pandas": "2.2.3",
+            "matplotlib": "3.10.8",
+            "h5py": "3.15.1"
+          }
+        }
+      ]
+    },
+    "melting_progression.png": {
+      "sha256": "d59814ffbd199b6cfd0ef1402a514b660feb074afd6f724b2281ba63df369266",
+      "components": [
+        {
+          "component": "melting_progression_temperature_and_front",
+          "sha256": "d59814ffbd199b6cfd0ef1402a514b660feb074afd6f724b2281ba63df369266",
+          "title": "",
+          "source_runs": [
+            "reference_1p5mm_dt_2p5s",
+            "reference_1p5mm_dt_2p5s",
+            "reference_1p5mm_dt_2p5s"
+          ],
+          "source_files": [
+            {
+              "path": "runs/reference_1p5mm_dt_2p5s/case.yaml",
+              "sha256": "cd445303a47fa503ea0bbef4910aec77c424b3a72cdb8b7602ee532b8a71f0d8"
+            },
+            {
+              "path": "runs/reference_1p5mm_dt_2p5s/fields.h5",
+              "sha256": "faa6b925b55242d94804fdf4fbc75fcb1b917cde96810faf5d17bfd28e97843e"
+            },
+            {
+              "path": "runs/reference_1p5mm_dt_2p5s/fields.xdmf",
+              "sha256": "cff0c2c2c793516f7ce3c2e787897d4a4bc35f1513a67f578131a4c49b989448"
+            },
+            {
+              "path": "runs/reference_1p5mm_dt_2p5s/history.csv",
+              "sha256": "c6a8ebe0de92730c3607e23b2c234c38d9b4b0d74c51139cd2a954a174dfae5e"
+            },
+            {
+              "path": "runs/reference_1p5mm_dt_2p5s/mesh.msh",
+              "sha256": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0"
+            },
+            {
+              "path": "runs/reference_1p5mm_dt_2p5s/mesh_summary.json",
+              "sha256": "671fbfab802c35a1391d0709738cd97a6697b912467a24576b52a70fcc96c56e"
+            },
+            {
+              "path": "runs/reference_1p5mm_dt_2p5s/summary.json",
+              "sha256": "8c40f76c599b1716134b6134c0aef88a3862023356f465a5504df5716521040e"
+            }
+          ],
+          "analysis": {
+            "panel_order": [
+              {
+                "run_id": "reference_1p5mm_dt_2p5s",
+                "time_s": 960.0,
+                "slice_axis": 1,
+                "slice_coordinate_m": -2.536462448457104e-08
+              },
+              {
+                "run_id": "reference_1p5mm_dt_2p5s",
+                "time_s": 1740.0,
+                "slice_axis": 1,
+                "slice_coordinate_m": -2.536462448457104e-08
+              },
+              {
+                "run_id": "reference_1p5mm_dt_2p5s",
+                "time_s": 2520.0,
+                "slice_axis": 1,
+                "slice_coordinate_m": -2.536462448457104e-08
+              }
+            ],
+            "row_order": [
+              "temperature"
+            ],
+            "flow_overlay": false,
+            "colour_limits": {
+              "temperature": [
+                26.666385037459747,
+                39.83616273747987
+              ]
+            },
+            "velocity": "P1 exported velocity, streamlines of in-plane projection, liquid mask T>=Tm; not 3D pathlines",
+            "melt_front": "T=Tm (f=0.5); contrasting contour, dashed on temperature",
+            "render": "tetra plane intersection, linear nodal scalar interpolation; liquid fraction evaluated on extracted vertices",
+            "no_panel_letters": true
+          },
+          "settings": {
+            "paper": "#FEFEFA",
+            "ink": "#242826",
+            "secondary": "#626862",
+            "rules": "#D9DCD6",
+            "colors": [
+              "#0072B2",
+              "#D55E00",
+              "#009E73",
+              "#CC79A7",
+              "#6F4C9B",
+              "#B8860B",
+              "#626862"
+            ],
+            "temperature": "inferno",
+            "fraction": "cividis",
+            "velocity": "viridis",
+            "difference": "RdBu_r",
+            "font": "DejaVu Sans",
+            "dpi": 350,
+            "accent": "#344E5C"
+          },
+          "axes": [
+            {
+              "xlabel": "",
+              "ylabel": "",
+              "xlim": [
+                -13.99999995657597,
+                13.99999901253102
+              ],
+              "ylim": [
+                -5.000000000000001,
+                70.0
+              ],
+              "series": []
+            },
+            {
+              "xlabel": "",
+              "ylabel": "",
+              "xlim": [
+                -13.99999995657597,
+                13.99999901253102
+              ],
+              "ylim": [
+                -5.000000000000001,
+                70.0
+              ],
+              "series": []
+            },
+            {
+              "xlabel": "",
+              "ylabel": "",
+              "xlim": [
+                -13.99999995657597,
+                13.99999901253102
+              ],
+              "ylim": [
+                -5.000000000000001,
+                70.0
+              ],
+              "series": []
+            },
+            {
+              "xlabel": "",
+              "ylabel": "Temperature [\u00b0C]",
+              "xlim": [
+                0.0,
+                1.0
+              ],
+              "ylim": [
+                26.666385037459747,
+                39.83616273747987
+              ],
+              "series": []
+            }
+          ],
+          "software": {
+            "python": "3.13.5",
+            "numpy": "2.3.5",
+            "scipy": "1.17.0",
+            "pandas": "2.2.3",
+            "matplotlib": "3.10.8",
+            "h5py": "3.15.1"
+          }
+        }
+      ]
+    },
+    "thermal_design_tradeoffs.png": {
+      "sha256": "00c2adeb83cf984706a00e03f2f92073fae78077501350a34493b699feeddb2c",
+      "components": [
+        {
+          "component": "pcm_thickness_temperature_mass_tradeoff",
+          "sha256": "28a58d2fd9f748f8475e20bbbe39874604e28ca049ce205e889f8f4e81dfc345",
+          "title": "PCM thickness and mass",
+          "source_runs": [
+            "radial_clearance_2p5mm",
+            "reference",
+            "radial_clearance_7p5mm"
+          ],
+          "source_files": [
+            {
+              "path": "runs/radial_clearance_2p5mm/case.yaml",
+              "sha256": "c35a51ae0e20d4660d90b132d5c8c6e4bb7d34148dd9d80d7bb16f5499d2592c"
+            },
+            {
+              "path": "runs/radial_clearance_2p5mm/history.csv",
+              "sha256": "85f7c9b0787f207320dbec0c706b070840fdb814f8ced40d7b3b88f8d2a8ba53"
+            },
+            {
+              "path": "runs/radial_clearance_2p5mm/mesh.msh",
+              "sha256": "1bcb6907f5a55e1a92d6b0a4162e41e9d0bb22f38f7da4ef895f3eb3ec4adf7b"
+            },
+            {
+              "path": "runs/radial_clearance_2p5mm/mesh_summary.json",
+              "sha256": "c72c461d99b33e7389c8c8ba16cef9afbd19b59fb3b3c8475ca7e396a552d516"
+            },
+            {
+              "path": "runs/radial_clearance_2p5mm/summary.json",
+              "sha256": "7f4ccc6f23e237bdb3c838cd855c74d6a12b7f181ab0a154749e827adb67f7d7"
+            },
+            {
+              "path": "runs/radial_clearance_7p5mm/case.yaml",
+              "sha256": "6a1e3218507dfc0238885efca8b643d43a51824d20b057559f28bece5ddb4a7e"
+            },
+            {
+              "path": "runs/radial_clearance_7p5mm/history.csv",
+              "sha256": "6563b90afb62b05b04a65ace9122a2914955f4e60ff868ac30e346ae0cfcaa9e"
+            },
+            {
+              "path": "runs/radial_clearance_7p5mm/mesh.msh",
+              "sha256": "04d72e4802105a243302a75d41c4398d80d9b7d5e7380d0837041640c35f311f"
+            },
+            {
+              "path": "runs/radial_clearance_7p5mm/mesh_summary.json",
+              "sha256": "6d43ed9f66d0ddf23a3094c113c3b285d1c7b3838b323cc755c48e39475e8fa3"
+            },
+            {
+              "path": "runs/radial_clearance_7p5mm/summary.json",
+              "sha256": "4016feceb4253fc6a8339147d54b3cd47d429c7d7e65f0e5fe47d17029d9734b"
+            },
+            {
+              "path": "runs/reference/case.yaml",
+              "sha256": "c44f065cd9de431101045a7b1ab656532b1de3aef3da4950e7bd47d5f22eb5b8"
+            },
+            {
+              "path": "runs/reference/history.csv",
+              "sha256": "261c867d5b34189d1ecfa07970f01032b5e049b9b2d321134b1fc96674efc489"
+            },
+            {
+              "path": "runs/reference/mesh.msh",
+              "sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84"
+            },
+            {
+              "path": "runs/reference/mesh_summary.json",
+              "sha256": "7bd5e5b4fdf72898da2fd110e0b54504c890f500a7b8547b339e64b72344e929"
+            },
+            {
+              "path": "runs/reference/summary.json",
+              "sha256": "841389c991c2f7a313a8c6dc2f5003cf6932a6e499cab9a14a60e8ac208a1838"
+            }
+          ],
+          "analysis": {
+            "no_global_optimum": true
+          },
+          "settings": {
+            "paper": "#FEFEFA",
+            "ink": "#242826",
+            "secondary": "#626862",
+            "rules": "#D9DCD6",
+            "colors": [
+              "#0072B2",
+              "#D55E00",
+              "#009E73",
+              "#CC79A7",
+              "#6F4C9B",
+              "#B8860B",
+              "#626862"
+            ],
+            "temperature": "inferno",
+            "fraction": "cividis",
+            "velocity": "viridis",
+            "difference": "RdBu_r",
+            "font": [
+              "Inter",
+              "IBM Plex Sans",
+              "DejaVu Sans"
+            ],
+            "dpi": 350,
+            "accent": "#344E5C"
+          },
+          "axes": [
+            {
+              "xlabel": "Radial clearance [mm]",
+              "ylabel": "Final maximum temperature [\u00b0C]",
+              "xlim": [
+                2.25,
+                7.75
+              ],
+              "ylim": [
+                38.0173631007124,
+                57.55656096736581
+              ],
+              "series": []
+            },
+            {
+              "xlabel": "Radial clearance [mm]",
+              "ylabel": "PCM mass [g]",
+              "xlim": [
+                2.25,
+                7.75
+              ],
+              "ylim": [
+                10.050293657345154,
+                38.188556400405275
+              ],
+              "series": []
+            }
+          ],
+          "software": {
+            "python": "3.13.5",
+            "numpy": "2.3.5",
+            "scipy": "1.17.0",
+            "pandas": "2.2.3",
+            "matplotlib": "3.10.8",
+            "h5py": "3.15.1"
+          }
+        },
+        {
+          "component": "finite_duration_operating_load_envelope",
+          "sha256": "4c46b0e2f8b2281025c2bb687e106307025e78c56819e71a2d0a8cbfcd24607e",
+          "title": "One-hour operating envelope",
+          "source_runs": [
+            "heat_load_1W",
+            "heat_load_1p5W",
+            "heat_load_1p75W",
+            "heat_load_1p875W",
+            "reference",
+            "heat_load_3W"
+          ],
+          "source_files": [
+            {
+              "path": "runs/heat_load_1W/case.yaml",
+              "sha256": "2a1cd01e56b64c2a7d90cc7a2c19979e40b166e2b927b83b34a613654bf027b0"
+            },
+            {
+              "path": "runs/heat_load_1W/history.csv",
+              "sha256": "0d5bfe9d0b03094a99253f76d258fb3f27b64abf9c4d7dab356811eb4c596497"
+            },
+            {
+              "path": "runs/heat_load_1W/mesh.msh",
+              "sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84"
+            },
+            {
+              "path": "runs/heat_load_1W/mesh_summary.json",
+              "sha256": "a8626e0c1e88ecb7cf8a59fd4174871af0c27fe14c2e2bfb7870b13c55d41dd2"
+            },
+            {
+              "path": "runs/heat_load_1W/summary.json",
+              "sha256": "f39897a9a765eded5dd47cede84ea122f1bfde10f1279036758553487ea40be5"
+            },
+            {
+              "path": "runs/heat_load_1p5W/case.yaml",
+              "sha256": "d30e530ca41df9bfa008ef6457cefc2cda0e2579f9d5333d7b0c91617f49b9d3"
+            },
+            {
+              "path": "runs/heat_load_1p5W/history.csv",
+              "sha256": "b6ebf1092d441f7d0faa1ea2c4b72f7084d9afa63a034727c2a2d3ace40fcec7"
+            },
+            {
+              "path": "runs/heat_load_1p5W/mesh.msh",
+              "sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84"
+            },
+            {
+              "path": "runs/heat_load_1p5W/mesh_summary.json",
+              "sha256": "e26fd40d0caa34c1f7d50399dace9e044e0c720793d0c1db159b2e6c62654d14"
+            },
+            {
+              "path": "runs/heat_load_1p5W/summary.json",
+              "sha256": "f86361c3363dc07df0f63809b06764999b1dc7a6e1b846ab2444f483548de715"
+            },
+            {
+              "path": "runs/heat_load_1p75W/case.yaml",
+              "sha256": "fb29e0365ff4a79af53c322da96a2b2ab130a0c86156042a0eeb245f72558205"
+            },
+            {
+              "path": "runs/heat_load_1p75W/history.csv",
+              "sha256": "669ee0ef5f7a3e74cfc1140d6704e744c0c3088cf1314a8e0a884d2699d1a024"
+            },
+            {
+              "path": "runs/heat_load_1p75W/mesh.msh",
+              "sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84"
+            },
+            {
+              "path": "runs/heat_load_1p75W/mesh_summary.json",
+              "sha256": "cf2ae43ab3d55a9e0c078e9fdb1e6b72eb5ef808d7ee2aa3bef91216726bc0b4"
+            },
+            {
+              "path": "runs/heat_load_1p75W/summary.json",
+              "sha256": "d8ac1cb63db681fee8b9c73203276c6409d43a321c3c600e4d0d6a44c6838e8a"
+            },
+            {
+              "path": "runs/heat_load_1p875W/case.yaml",
+              "sha256": "df284446a58d99bbd08e18dcefdee92f00b046cb1ef07d42ab04e732b8862ec9"
+            },
+            {
+              "path": "runs/heat_load_1p875W/history.csv",
+              "sha256": "cba950363da49068abd10d1ba35fb8b9d576a5960c6334e18e4ffe3af3a3cfa0"
+            },
+            {
+              "path": "runs/heat_load_1p875W/mesh.msh",
+              "sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84"
+            },
+            {
+              "path": "runs/heat_load_1p875W/mesh_summary.json",
+              "sha256": "7d4583e7c5dcaf8669a564edb033e13e496174c8b22da552a426794fbdb6a966"
+            },
+            {
+              "path": "runs/heat_load_1p875W/summary.json",
+              "sha256": "5e4af9baf2959584842e0e9018e8e02f4348eaa25c7be503b44bb55d95e0206c"
+            },
+            {
+              "path": "runs/heat_load_3W/case.yaml",
+              "sha256": "e2e00f2308121b68dba865fe7a8578b00188498286d70864e99f54579e216b6a"
+            },
+            {
+              "path": "runs/heat_load_3W/history.csv",
+              "sha256": "240fc1f2ea3f584d4da745ba374a405a4bf232525d54e7dc2b31069927cf50de"
+            },
+            {
+              "path": "runs/heat_load_3W/mesh.msh",
+              "sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84"
+            },
+            {
+              "path": "runs/heat_load_3W/mesh_summary.json",
+              "sha256": "a278b0df7d16f97081b559427bd467a17ae663fb955c566929284122b8ca7c2e"
+            },
+            {
+              "path": "runs/heat_load_3W/summary.json",
+              "sha256": "545d862b8cc5c2239a4413ab8faf3d08118f2751ac0258056251440da9c9b6a0"
+            },
+            {
+              "path": "runs/reference/case.yaml",
+              "sha256": "c44f065cd9de431101045a7b1ab656532b1de3aef3da4950e7bd47d5f22eb5b8"
+            },
+            {
+              "path": "runs/reference/history.csv",
+              "sha256": "261c867d5b34189d1ecfa07970f01032b5e049b9b2d321134b1fc96674efc489"
+            },
+            {
+              "path": "runs/reference/mesh.msh",
+              "sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84"
+            },
+            {
+              "path": "runs/reference/mesh_summary.json",
+              "sha256": "7bd5e5b4fdf72898da2fd110e0b54504c890f500a7b8547b339e64b72344e929"
+            },
+            {
+              "path": "runs/reference/summary.json",
+              "sha256": "841389c991c2f7a313a8c6dc2f5003cf6932a6e499cab9a14a60e8ac208a1838"
+            }
+          ],
+          "analysis": {
+            "threshold_C": 40.0,
+            "brackets": [
+              {
+                "lower_W": 1.75,
+                "upper_W": 1.875,
+                "linear_interpolated_W": 1.8641564051133357
+              }
+            ],
+            "model": "piecewise linear interpolation of peak values, not steady-state limit"
+          },
+          "settings": {
+            "paper": "#FEFEFA",
+            "ink": "#242826",
+            "secondary": "#626862",
+            "rules": "#D9DCD6",
+            "colors": [
+              "#0072B2",
+              "#D55E00",
+              "#009E73",
+              "#CC79A7",
+              "#6F4C9B",
+              "#B8860B",
+              "#626862"
+            ],
+            "temperature": "inferno",
+            "fraction": "cividis",
+            "velocity": "viridis",
+            "difference": "RdBu_r",
+            "font": [
+              "Inter",
+              "IBM Plex Sans",
+              "DejaVu Sans"
+            ],
+            "dpi": 350,
+            "accent": "#344E5C"
+          },
+          "axes": [
+            {
+              "xlabel": "Heat generation [W]",
+              "ylabel": "Peak battery temperature [\u00b0C]",
+              "xlim": [
+                0.9,
+                3.1
+              ],
+              "ylim": [
+                31.58700872032373,
+                59.96549798152099
+              ],
+              "series": []
+            }
+          ],
+          "software": {
+            "python": "3.13.5",
+            "numpy": "2.3.5",
+            "scipy": "1.17.0",
+            "pandas": "2.2.3",
+            "matplotlib": "3.10.8",
+            "h5py": "3.15.1"
+          }
+        }
+      ]
+    },
+    "transport_mechanisms.png": {
+      "sha256": "bc0fc0cd261817dde8c9911a3221700bdbd53c47a79907ca44836f73dfd63bd0",
+      "components": [
+        {
+          "component": "natural_convection_mechanism_fields",
+          "sha256": "6d28c3a50da7f0102403996331b5a56f182f8c89b3bb7885e7cb30422e7539d9",
+          "title": "Temperature and melt interface",
+          "source_runs": [
+            "reference_1p5mm",
+            "conduction_only_1p5mm"
+          ],
+          "source_files": [
+            {
+              "path": "runs/conduction_only_1p5mm/case.yaml",
+              "sha256": "8eede0df12e6f2aa8641d7e351f8fcdc2318458507569da92cd4ea437071fa1c"
+            },
+            {
+              "path": "runs/conduction_only_1p5mm/fields.h5",
+              "sha256": "ccedae517ce3a62addeb20b375014403b8bf1a0b71a61d4c459078ad18395cec"
+            },
+            {
+              "path": "runs/conduction_only_1p5mm/fields.xdmf",
+              "sha256": "cff0c2c2c793516f7ce3c2e787897d4a4bc35f1513a67f578131a4c49b989448"
+            },
+            {
+              "path": "runs/conduction_only_1p5mm/history.csv",
+              "sha256": "f5baf0a3b3727bace90f4f759259d78f28f5d0bdb6072fc8c6d144840debbd5b"
+            },
+            {
+              "path": "runs/conduction_only_1p5mm/mesh.msh",
+              "sha256": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0"
+            },
+            {
+              "path": "runs/conduction_only_1p5mm/mesh_summary.json",
+              "sha256": "2bcfcb448f1784212eca024abf0c8b7248a53a3798a2751a027d68045c51dca1"
+            },
+            {
+              "path": "runs/conduction_only_1p5mm/summary.json",
+              "sha256": "0ba799d19f0e88b8f35b1a5d317dc9f4b62c6a83333f62e5e840b67d81686577"
+            },
+            {
+              "path": "runs/reference_1p5mm/case.yaml",
+              "sha256": "7e556cac5c4b6fd3e56aa88052f4cf560386d35dba961616fbf320444aabffc1"
+            },
+            {
+              "path": "runs/reference_1p5mm/fields.h5",
+              "sha256": "d1aa841cb130a54ed906e08770106d6fe18d006991fb436a739a201c74b2dd95"
+            },
+            {
+              "path": "runs/reference_1p5mm/fields.xdmf",
+              "sha256": "cff0c2c2c793516f7ce3c2e787897d4a4bc35f1513a67f578131a4c49b989448"
+            },
+            {
+              "path": "runs/reference_1p5mm/history.csv",
+              "sha256": "2010afd42c0a0357c448cdbe189b837eca9140227f31b99f4ec7a44e8b038f07"
+            },
+            {
+              "path": "runs/reference_1p5mm/mesh.msh",
+              "sha256": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0"
+            },
+            {
+              "path": "runs/reference_1p5mm/mesh_summary.json",
+              "sha256": "7f65f2f8f51c4d120ee2e8a5f08812a957d9acc5095229a2a2af733c2cc7ec14"
+            },
+            {
+              "path": "runs/reference_1p5mm/summary.json",
+              "sha256": "afe5b925cbfd4a0508c1a687929316841aac4a20d235be811a3176fb11085f4e"
+            }
+          ],
+          "analysis": {
+            "panel_order": [
+              {
+                "run_id": "reference_1p5mm",
+                "time_s": 1740.0,
+                "slice_axis": 1,
+                "slice_coordinate_m": -2.536462448457104e-08
+              },
+              {
+                "run_id": "conduction_only_1p5mm",
+                "time_s": 1740.0,
+                "slice_axis": 1,
+                "slice_coordinate_m": -2.536462448457104e-08
+              }
+            ],
+            "row_order": [
+              "temperature"
+            ],
+            "flow_overlay": true,
+            "colour_limits": {
+              "temperature": [
+                26.820408726394817,
+                40.34565448752744
+              ]
+            },
+            "velocity": "P1 exported velocity, streamlines of in-plane projection, liquid mask T>=Tm; not 3D pathlines",
+            "melt_front": "T=Tm (f=0.5); contrasting contour, dashed on temperature",
+            "render": "tetra plane intersection, linear nodal scalar interpolation; liquid fraction evaluated on extracted vertices",
+            "no_panel_letters": true
+          },
+          "settings": {
+            "paper": "#FEFEFA",
+            "ink": "#242826",
+            "secondary": "#626862",
+            "rules": "#D9DCD6",
+            "colors": [
+              "#0072B2",
+              "#D55E00",
+              "#009E73",
+              "#CC79A7",
+              "#6F4C9B",
+              "#B8860B",
+              "#626862"
+            ],
+            "temperature": "inferno",
+            "fraction": "cividis",
+            "velocity": "viridis",
+            "difference": "RdBu_r",
+            "font": "DejaVu Sans",
+            "dpi": 350,
+            "accent": "#344E5C"
+          },
+          "axes": [
+            {
+              "xlabel": "",
+              "ylabel": "",
+              "xlim": [
+                -13.99999995657597,
+                13.99999901253102
+              ],
+              "ylim": [
+                -5.000000000000001,
+                70.0
+              ],
+              "series": []
+            },
+            {
+              "xlabel": "",
+              "ylabel": "",
+              "xlim": [
+                -13.99999995657597,
+                13.99999901253102
+              ],
+              "ylim": [
+                -5.000000000000001,
+                70.0
+              ],
+              "series": []
+            },
+            {
+              "xlabel": "",
+              "ylabel": "Temperature [\u00b0C]",
+              "xlim": [
+                0.0,
+                1.0
+              ],
+              "ylim": [
+                26.820408726394817,
+                40.34565448752744
+              ],
+              "series": []
+            }
+          ],
+          "software": {
+            "python": "3.13.5",
+            "numpy": "2.3.5",
+            "scipy": "1.17.0",
+            "pandas": "2.2.3",
+            "matplotlib": "3.10.8",
+            "h5py": "3.15.1"
+          }
+        },
+        {
+          "component": "flow_battery_temperature_histories",
+          "sha256": "76b5f28b49ab83a5d731e06aedc71f15fceb1a4fe74364def0a2046d3562c118",
+          "title": "Natural convection",
+          "source_runs": [
+            "reference_1p5mm",
+            "conduction_only_1p5mm"
+          ],
+          "source_files": [
+            {
+              "path": "runs/conduction_only_1p5mm/case.yaml",
+              "sha256": "8eede0df12e6f2aa8641d7e351f8fcdc2318458507569da92cd4ea437071fa1c"
+            },
+            {
+              "path": "runs/conduction_only_1p5mm/history.csv",
+              "sha256": "f5baf0a3b3727bace90f4f759259d78f28f5d0bdb6072fc8c6d144840debbd5b"
+            },
+            {
+              "path": "runs/conduction_only_1p5mm/mesh.msh",
+              "sha256": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0"
+            },
+            {
+              "path": "runs/conduction_only_1p5mm/mesh_summary.json",
+              "sha256": "2bcfcb448f1784212eca024abf0c8b7248a53a3798a2751a027d68045c51dca1"
+            },
+            {
+              "path": "runs/conduction_only_1p5mm/summary.json",
+              "sha256": "0ba799d19f0e88b8f35b1a5d317dc9f4b62c6a83333f62e5e840b67d81686577"
+            },
+            {
+              "path": "runs/reference_1p5mm/case.yaml",
+              "sha256": "7e556cac5c4b6fd3e56aa88052f4cf560386d35dba961616fbf320444aabffc1"
+            },
+            {
+              "path": "runs/reference_1p5mm/history.csv",
+              "sha256": "2010afd42c0a0357c448cdbe189b837eca9140227f31b99f4ec7a44e8b038f07"
+            },
+            {
+              "path": "runs/reference_1p5mm/mesh.msh",
+              "sha256": "c396fda31d458ac2cf70d24931d0dadc95b54807ed9e16c3e1b2ee165be334a0"
+            },
+            {
+              "path": "runs/reference_1p5mm/mesh_summary.json",
+              "sha256": "7f65f2f8f51c4d120ee2e8a5f08812a957d9acc5095229a2a2af733c2cc7ec14"
+            },
+            {
+              "path": "runs/reference_1p5mm/summary.json",
+              "sha256": "afe5b925cbfd4a0508c1a687929316841aac4a20d235be811a3176fb11085f4e"
+            }
+          ],
+          "analysis": {
+            "metric": "battery_Tmax_C",
+            "threshold_K": [
+              313.15,
+              313.15
+            ],
+            "matching": "same duration, nominal mesh/time step, exact mesh for fixed geometry"
+          },
+          "settings": {
+            "paper": "#FEFEFA",
+            "ink": "#242826",
+            "secondary": "#626862",
+            "rules": "#D9DCD6",
+            "colors": [
+              "#0072B2",
+              "#D55E00",
+              "#009E73",
+              "#CC79A7",
+              "#6F4C9B",
+              "#B8860B",
+              "#626862"
+            ],
+            "temperature": "inferno",
+            "fraction": "cividis",
+            "velocity": "viridis",
+            "difference": "RdBu_r",
+            "font": [
+              "Inter",
+              "IBM Plex Sans",
+              "DejaVu Sans"
+            ],
+            "dpi": 350,
+            "accent": "#344E5C"
+          },
+          "axes": [
+            {
+              "xlabel": "Time [min]",
+              "ylabel": "Maximum battery temperature [\u00b0C]",
+              "xlim": [
+                -3.0,
+                63.0
+              ],
+              "ylim": [
+                23.94417431036657,
+                47.172339482302
+              ],
+              "series": [
+                {
+                  "label": "Coupled convection",
+                  "color": "#0072b2",
+                  "linestyle": "-"
+                },
+                {
+                  "label": "Conduction only",
+                  "color": "#d55e00",
+                  "linestyle": "--"
+                },
+                {
+                  "label": "40 \u00b0C criterion",
+                  "color": "#242826",
+                  "linestyle": ":"
+                }
+              ]
+            }
+          ],
+          "software": {
+            "python": "3.13.5",
+            "numpy": "2.3.5",
+            "scipy": "1.17.0",
+            "pandas": "2.2.3",
+            "matplotlib": "3.10.8",
+            "h5py": "3.15.1"
+          }
+        },
+        {
+          "component": "latent_battery_temperature_histories",
+          "sha256": "ce1e6da6e554dca105f8069c9ba9e8a7f0651d309f84eddd9f2a26a18bb03d4b",
+          "title": "Latent heat",
+          "source_runs": [
+            "reference",
+            "zero_latent_heat"
+          ],
+          "source_files": [
+            {
+              "path": "runs/reference/case.yaml",
+              "sha256": "c44f065cd9de431101045a7b1ab656532b1de3aef3da4950e7bd47d5f22eb5b8"
+            },
+            {
+              "path": "runs/reference/history.csv",
+              "sha256": "261c867d5b34189d1ecfa07970f01032b5e049b9b2d321134b1fc96674efc489"
+            },
+            {
+              "path": "runs/reference/mesh.msh",
+              "sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84"
+            },
+            {
+              "path": "runs/reference/mesh_summary.json",
+              "sha256": "7bd5e5b4fdf72898da2fd110e0b54504c890f500a7b8547b339e64b72344e929"
+            },
+            {
+              "path": "runs/reference/summary.json",
+              "sha256": "841389c991c2f7a313a8c6dc2f5003cf6932a6e499cab9a14a60e8ac208a1838"
+            },
+            {
+              "path": "runs/zero_latent_heat/case.yaml",
+              "sha256": "ef0d3e52a6aafd2a7e3c168067c507933b624ab5bd8eb7d84b640e84ae5bf018"
+            },
+            {
+              "path": "runs/zero_latent_heat/history.csv",
+              "sha256": "58247b5ece67ee2a5f3db2941501ae0e8542efc2ab4c2b7eba26bb3ad381f4d0"
+            },
+            {
+              "path": "runs/zero_latent_heat/mesh.msh",
+              "sha256": "1affc8f21e94e101efc2ecf5bc2766c0dd658ec6a6d38e6e1d6ee9d2445bcc84"
+            },
+            {
+              "path": "runs/zero_latent_heat/mesh_summary.json",
+              "sha256": "7bd5e5b4fdf72898da2fd110e0b54504c890f500a7b8547b339e64b72344e929"
+            },
+            {
+              "path": "runs/zero_latent_heat/summary.json",
+              "sha256": "e51eb98434664638f8a3530619c720912d073211fe1393cda4b10d4fb775da2a"
+            }
+          ],
+          "analysis": {
+            "metric": "battery_Tmax_C",
+            "threshold_K": [
+              313.15,
+              313.15
+            ],
+            "matching": "same duration, nominal mesh/time step, exact mesh for fixed geometry"
+          },
+          "settings": {
+            "paper": "#FEFEFA",
+            "ink": "#242826",
+            "secondary": "#626862",
+            "rules": "#D9DCD6",
+            "colors": [
+              "#0072B2",
+              "#D55E00",
+              "#009E73",
+              "#CC79A7",
+              "#6F4C9B",
+              "#B8860B",
+              "#626862"
+            ],
+            "temperature": "inferno",
+            "fraction": "cividis",
+            "velocity": "viridis",
+            "difference": "RdBu_r",
+            "font": [
+              "Inter",
+              "IBM Plex Sans",
+              "DejaVu Sans"
+            ],
+            "dpi": 350,
+            "accent": "#344E5C"
+          },
+          "axes": [
+            {
+              "xlabel": "Time [min]",
+              "ylabel": "Maximum battery temperature [\u00b0C]",
+              "xlim": [
+                -3.0,
+                63.0
+              ],
+              "ylim": [
+                23.368491206994612,
+                59.261684653113115
+              ],
+              "series": [
+                {
+                  "label": "Latent storage",
+                  "color": "#0072b2",
+                  "linestyle": "-"
+                },
+                {
+                  "label": "Zero latent heat",
+                  "color": "#d55e00",
+                  "linestyle": "--"
+                },
+                {
+                  "label": "40 \u00b0C criterion",
+                  "color": "#242826",
+                  "linestyle": ":"
+                }
+              ]
+            }
+          ],
+          "software": {
+            "python": "3.13.5",
+            "numpy": "2.3.5",
+            "scipy": "1.17.0",
+            "pandas": "2.2.3",
+            "matplotlib": "3.10.8",
+            "h5py": "3.15.1"
+          }
+        }
+      ]
+    }
+  },
+  "published_tables": {
+    "thermal_histories.csv": {
+      "sha256": "e28ec83d6d97ab9c34550e0b545cc0e1229096b48749559913416f3618943e94",
+      "rows": 28880
+    },
+    "simulation_summary.csv": {
+      "sha256": "c3ae923442063889a3d97caee1c68b7fb7a59450574ca7f67b4dd0bc02ed99b7",
+      "rows": 36
+    },
+    "verification_errors.csv": {
+      "sha256": "09e1b3234fca35bd3e8377fed898921b879d5986ee69a9ee1ce81349505c1a0c",
+      "rows": 24
+    },
+    "grid_convergence.csv": {
+      "sha256": "f61e7eecf693bbb467f8f2fe697f8a59843cb0d376d7040971e66c65826be71f",
+      "rows": 2
+    }
+  },
+  "experimental_reference": {
+    "doi": "10.17632/vwfy4csbcs.1",
+    "license": "CC BY 4.0",
+    "sha256": "e325df99ef28525cf5ffdb14554093a9595a0654b988bb1c11814a60634b7a5e"
+  }
+}

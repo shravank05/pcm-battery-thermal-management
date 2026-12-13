@@ -1,0 +1,323 @@
+# Overrides are applied recursively to reference.yaml. Meshes are the original tagged Gmsh meshes.
+reference:
+  study: refinement
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides: {}
+conduction_only_1p5mm:
+  study: mechanisms
+  mesh: data/meshes/annular_1p5mm.msh
+  overrides:
+    mesh:
+      max_size_mm: 1.5
+    physics:
+      flow_enabled: false
+cylinder_in_box:
+  study: geometry
+  mesh: data/meshes/cylinder_in_box_2p0mm.msh
+  overrides:
+    geometry:
+      kind: cylinder_in_box
+      pcm_envelope_width_mm: 24.814353912677223
+      pcm_envelope_depth_mm: 24.814353912677223
+eicosane:
+  study: materials
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    materials:
+      pcm:
+        name: C20_approximate_screening
+        reference_density_kg_m3: 773.8
+        reference_temperature_K: 313.2
+        solid_cp_J_kgK: 1850.0
+        liquid_cp_J_kgK: 2320.0
+        solid_k_W_mK: 0.45
+        viscosity_Pa_s: 0.00401
+        expansion_coefficient_K_inv: 0.000709
+        melting_temperature_K: 308.84
+        latent_heat_J_kg: 247050.0
+exterior_convection_20:
+  study: operating_conditions
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    thermal:
+      convection_coefficient_W_m2K: 20.0
+exterior_convection_5:
+  study: operating_conditions
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    thermal:
+      convection_coefficient_W_m2K: 5.0
+heat_load_1W:
+  study: load
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    thermal:
+      load:
+        mode: constant_power
+        power_W: 1.0
+heat_load_1W_1p5mm:
+  study: load
+  mesh: data/meshes/annular_1p5mm.msh
+  overrides:
+    mesh:
+      max_size_mm: 1.5
+    thermal:
+      load:
+        mode: constant_power
+        power_W: 1.0
+heat_load_1p5W:
+  study: load
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    thermal:
+      load:
+        mode: constant_power
+        power_W: 1.5
+heat_load_1p75W:
+  study: load
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    thermal:
+      load:
+        mode: constant_power
+        power_W: 1.75
+heat_load_1p875W:
+  study: load
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    thermal:
+      load:
+        mode: constant_power
+        power_W: 1.875
+heat_load_3W:
+  study: load
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    thermal:
+      load:
+        mode: constant_power
+        power_W: 3.0
+heat_load_3W_1p5mm:
+  study: load
+  mesh: data/meshes/annular_1p5mm.msh
+  overrides:
+    mesh:
+      max_size_mm: 1.5
+    thermal:
+      load:
+        mode: constant_power
+        power_W: 3.0
+heat_load_3W_1p5mm_dt_1p25s_900s:
+  study: load
+  mesh: data/meshes/annular_1p5mm.msh
+  overrides:
+    mesh:
+      max_size_mm: 1.5
+    simulation:
+      duration_s: 900
+      timestep_s: 1.25
+      max_timestep_s: 1.25
+    thermal:
+      load:
+        mode: constant_power
+        power_W: 3.0
+heat_load_3W_1p5mm_dt_2p5s:
+  study: load
+  mesh: data/meshes/annular_1p5mm.msh
+  overrides:
+    mesh:
+      max_size_mm: 1.5
+    simulation:
+      timestep_s: 2.5
+      max_timestep_s: 2.5
+    thermal:
+      load:
+        mode: constant_power
+        power_W: 3.0
+hexadecane:
+  study: materials
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    materials:
+      pcm:
+        name: C16_approximate_screening
+        reference_density_kg_m3: 759.7
+        reference_temperature_K: 313.2
+        solid_cp_J_kgK: 1800.0
+        liquid_cp_J_kgK: 2280.0
+        solid_k_W_mK: 0.34
+        liquid_k_W_mK: 0.143
+        viscosity_Pa_s: 0.002264
+        expansion_coefficient_K_inv: 0.00087
+        melting_temperature_K: 290.9
+        latent_heat_J_kg: 235130.0
+melting_interval_1K:
+  study: numerical_sensitivity
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    physics:
+      phase_change:
+        melting_interval_K: 1.0
+melting_interval_1K_dt_1p25s_1800s:
+  study: numerical_sensitivity
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    simulation:
+      duration_s: 1800
+      timestep_s: 1.25
+      max_timestep_s: 1.25
+    physics:
+      phase_change:
+        melting_interval_K: 1.0
+melting_interval_1K_dt_2p5s:
+  study: numerical_sensitivity
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    simulation:
+      timestep_s: 2.5
+      max_timestep_s: 2.5
+    physics:
+      phase_change:
+        melting_interval_K: 1.0
+melting_interval_4K:
+  study: numerical_sensitivity
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    physics:
+      phase_change:
+        melting_interval_K: 4.0
+mushy_coefficient_1e4:
+  study: numerical_sensitivity
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    physics:
+      phase_change:
+        mushy_zone_coefficient_kg_m3s: 10000.0
+mushy_coefficient_1e6:
+  study: numerical_sensitivity
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    physics:
+      phase_change:
+        mushy_zone_coefficient_kg_m3s: 1000000.0
+octadecane_double_conductivity:
+  study: materials
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    materials:
+      pcm:
+        name: C18_hypothetical_2x_conductivity
+        solid_k_W_mK: 0.64
+        liquid_k_W_mK: 0.3
+prismatic_cell:
+  study: geometry
+  mesh: data/meshes/prismatic_2p0mm.msh
+  overrides:
+    geometry:
+      kind: prismatic
+      pcm_envelope_width_mm: 24.814353912677223
+      pcm_envelope_depth_mm: 24.814353912677223
+      cell_width_mm: 15.952084658149642
+      cell_depth_mm: 15.952084658149642
+pulse_and_rest:
+  study: operating_conditions
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    thermal:
+      load:
+        mode: power_history
+        history_s_W:
+        - - 0.0
+          - 4.0
+        - - 1799.0
+          - 4.0
+        - - 1801.0
+          - 0.0
+        - - 3600.0
+          - 0.0
+radial_clearance_2p5mm:
+  study: geometry
+  mesh: data/meshes/annular_2p0mm_clearance_2p5mm.msh
+  overrides:
+    geometry:
+      radial_clearance_mm: 2.5
+radial_clearance_7p5mm:
+  study: geometry
+  mesh: data/meshes/annular_2p0mm_clearance_7p5mm.msh
+  overrides:
+    geometry:
+      radial_clearance_mm: 7.5
+reference_1p2mm:
+  study: refinement
+  mesh: data/meshes/annular_1p2mm.msh
+  overrides:
+    mesh:
+      max_size_mm: 1.2
+reference_1p5mm:
+  study: refinement
+  mesh: data/meshes/annular_1p5mm.msh
+  overrides:
+    mesh:
+      max_size_mm: 1.5
+reference_1p5mm_dt_10s:
+  study: refinement
+  mesh: data/meshes/annular_1p5mm.msh
+  overrides:
+    mesh:
+      max_size_mm: 1.5
+    simulation:
+      timestep_s: 10.0
+      max_timestep_s: 10.0
+reference_1p5mm_dt_2p5s:
+  study: refinement
+  mesh: data/meshes/annular_1p5mm.msh
+  overrides:
+    mesh:
+      max_size_mm: 1.5
+    simulation:
+      timestep_s: 2.5
+      max_timestep_s: 2.5
+reference_dt_10s:
+  study: refinement
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    simulation:
+      timestep_s: 10.0
+      max_timestep_s: 10.0
+reference_dt_2p5s:
+  study: refinement
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    simulation:
+      timestep_s: 2.5
+      max_timestep_s: 2.5
+streamline_diffusion_0p5:
+  study: numerical_sensitivity
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    numerics:
+      heat:
+        streamline_diffusion: 0.5
+transverse_gravity:
+  study: operating_conditions
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    thermal:
+      gravity_m_s2:
+      - -9.81
+      - 0.0
+      - 0.0
+zero_latent_heat:
+  study: mechanisms
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    materials:
+      pcm:
+        latent_heat_J_kg: 0.0
+streamline_diffusion_0:
+  study: limitations
+  mesh: data/meshes/annular_2p0mm.msh
+  overrides:
+    numerics:
+      heat:
+        streamline_diffusion: 0.0
